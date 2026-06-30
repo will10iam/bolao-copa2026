@@ -1,0 +1,159 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.header { display: flex; flex-direction: column; gap: var(--space-1); }
+.title { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 700; }
+
+/* Hero card */
+.heroCard { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.avatarSection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.avatarWrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.changePhotoBtn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--bg-elevated);
+  border: 2px solid var(--bg-card);
+  font-size: var(--text-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.changePhotoBtn:hover:not(:disabled) { background-color: var(--accent-dim); }
+.changePhotoBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.hiddenInput { display: none; }
+
+.heroInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.heroName {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heroEmail {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+
+.stat { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.statValue { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 700; color: var(--accent); }
+.statLabel { font-size: var(--text-xs); color: var(--text-muted); white-space: nowrap; }
+.statDivider { width: 1px; height: 32px; background-color: var(--border); }
+
+/* Palpite especial */
+.sectionTitle { font-size: var(--text-base); font-weight: 700; margin-bottom: var(--space-3); }
+
+.tournamentGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
+
+.tournamentItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  background-color: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.tournamentIcon { font-size: var(--text-xl); }
+.tournamentLabel { font-size: var(--text-xs); color: var(--text-muted); }
+.tournamentValue { font-size: var(--text-sm); font-weight: 600; }
+
+/* Editar campos */
+.fieldRow {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.fieldRow > :first-child { flex: 1; }
+
+.formStack { display: flex; flex-direction: column; gap: var(--space-4); }
+
+/* Logout / Delete */
+.deleteLink {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-align: center;
+  padding: var(--space-2);
+  transition: color var(--transition);
+}
+
+.deleteLink:hover { color: var(--red); }
+
+/* Delete modal */
+.deleteModal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+.deleteEmoji { font-size: 2.5rem; }
+.deleteTitle { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 700; }
+
+.deleteText {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  width: 100%;
+}
+
+.deleteText strong { color: var(--red); }
+
+.deleteActions {
+  display: flex;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.deleteActions > * { flex: 1; }
+
+@media (max-width: 360px) {
+  .tournamentGrid { grid-template-columns: 1fr; }
+  .fieldRow { flex-direction: column; align-items: stretch; }
+}

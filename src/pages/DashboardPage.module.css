@@ -1,0 +1,127 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-2);
+}
+
+.sectionTitle {
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.sectionLink {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.sectionLink:hover {
+  text-decoration: underline;
+}
+
+.gamesList {
+  display: flex;
+  flex-direction: column;
+}
+
+.emptyText {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  text-align: center;
+  padding: var(--space-6) 0;
+}
+
+@media (min-width: 480px) {
+  .statsGrid {
+    gap: var(--space-4);
+  }
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Aviso palpite especial */
+.tournamentNotice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: linear-gradient(135deg, rgba(59,130,246,0.12) 0%, rgba(59,130,246,0.04) 100%);
+  border: 1px solid var(--blue);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  transition: background-color var(--transition);
+  text-decoration: none;
+}
+
+.tournamentNotice:hover {
+  background: linear-gradient(135deg, rgba(59,130,246,0.2) 0%, rgba(59,130,246,0.08) 100%);
+}
+
+.tournamentNoticeIcon {
+  font-size: var(--text-2xl);
+  flex-shrink: 0;
+}
+
+.tournamentNoticeContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.tournamentNoticeContent strong {
+  font-size: var(--text-sm);
+  color: var(--blue);
+}
+
+.tournamentNoticeContent p {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.tournamentNoticeContent p strong {
+  color: var(--text-primary);
+}
+
+.tournamentNoticeArrow {
+  font-size: var(--text-2xl);
+  color: var(--blue);
+  flex-shrink: 0;
+  font-weight: 300;
+}

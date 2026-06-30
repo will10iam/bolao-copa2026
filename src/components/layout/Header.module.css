@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+  padding: 0 var(--space-4);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-base);
+  z-index: 50;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.brand strong {
+  color: var(--text-primary);
+}
+
+.points {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--accent-dim);
+  border-radius: var(--radius-full);
+}
+
+.pointsValue {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-base);
+  color: var(--accent);
+}
+
+.pointsLabel {
+  font-size: var(--text-xs);
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+@media (min-width: 1024px) {
+  .header {
+    display: none;
+  }
+}

@@ -1,0 +1,70 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+.inputWrapper.hasError {
+  border-color: var(--red);
+}
+
+.inputWrapper.hasError:focus-within {
+  box-shadow: 0 0 0 3px var(--red-dim);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  background: transparent;
+  min-height: 44px;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.withLeftIcon {
+  padding-left: var(--space-2);
+}
+
+.leftIcon {
+  display: flex;
+  align-items: center;
+  padding-left: var(--space-4);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.errorText {
+  font-size: var(--text-sm);
+  color: var(--red);
+}
+
+.helperText {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}

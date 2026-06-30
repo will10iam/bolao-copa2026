@@ -1,0 +1,677 @@
+{
+  "06gjtFqD8EVIdspTmxhkdUHk73c2_P6dgUKxlYsSFKFS26I8o": {
+    "userId": "06gjtFqD8EVIdspTmxhkdUHk73c2",
+    "matchId": "P6dgUKxlYsSFKFS26I8o",
+    "golsCasa": 0,
+    "golsFora": 0,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782611269,
+      "_nanoseconds": 712000000
+    },
+    "updatedAt": {
+      "_seconds": 1782611269,
+      "_nanoseconds": 712000000
+    }
+  },
+  "06gjtFqD8EVIdspTmxhkdUHk73c2_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "06gjtFqD8EVIdspTmxhkdUHk73c2",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 2,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782482284,
+      "_nanoseconds": 302000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "06gjtFqD8EVIdspTmxhkdUHk73c2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "06gjtFqD8EVIdspTmxhkdUHk73c2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 4,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1782056033,
+      "_nanoseconds": 508000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "0ED5ufR4lYOIcqn0dRXGYJoRxHT2_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "0ED5ufR4lYOIcqn0dRXGYJoRxHT2",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 0,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782414952,
+      "_nanoseconds": 22000000
+    },
+    "updatedAt": {
+      "_seconds": 1782437385,
+      "_nanoseconds": 730000000
+    },
+    "pontos": 0
+  },
+  "0ED5ufR4lYOIcqn0dRXGYJoRxHT2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "0ED5ufR4lYOIcqn0dRXGYJoRxHT2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 2,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1781770489,
+      "_nanoseconds": 936000000
+    },
+    "updatedAt": {
+      "_seconds": 1781837552,
+      "_nanoseconds": 987000000
+    },
+    "pontos": 0
+  },
+  "3v7yT2n631QPDzGRH7JEcggZ4323_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "3v7yT2n631QPDzGRH7JEcggZ4323",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 3,
+    "golsFora": 4,
+    "createdAt": {
+      "_seconds": 1782500273,
+      "_nanoseconds": 311000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "5BzHf6fv5QfEDayMUFjOH7AQyCl1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "5BzHf6fv5QfEDayMUFjOH7AQyCl1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1782327087,
+      "_nanoseconds": 208000000
+    },
+    "updatedAt": {
+      "_seconds": 1782356923,
+      "_nanoseconds": 430000000
+    },
+    "pontos": 0
+  },
+  "7NDCHBZ1UIR1e8PodeVBtSWBiJg1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "7NDCHBZ1UIR1e8PodeVBtSWBiJg1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782468245,
+      "_nanoseconds": 800000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "7NDCHBZ1UIR1e8PodeVBtSWBiJg1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "7NDCHBZ1UIR1e8PodeVBtSWBiJg1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1782054375,
+      "_nanoseconds": 244000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "A05qOy9BqKO7aCbp4xGFlORCoM53_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "A05qOy9BqKO7aCbp4xGFlORCoM53",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 0,
+    "createdAt": {
+      "_seconds": 1782385758,
+      "_nanoseconds": 473000000
+    },
+    "golsFora": 3,
+    "updatedAt": {
+      "_seconds": 1782437385,
+      "_nanoseconds": 730000000
+    },
+    "pontos": 0
+  },
+  "A05qOy9BqKO7aCbp4xGFlORCoM53_gTYSpfejCsDloLYB5bYv": {
+    "userId": "A05qOy9BqKO7aCbp4xGFlORCoM53",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 0,
+    "golsFora": 2,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782287085,
+      "_nanoseconds": 630000000
+    },
+    "updatedAt": {
+      "_seconds": 1782356923,
+      "_nanoseconds": 430000000
+    }
+  },
+  "AouwbGt2OkVWX637oNjbBoURZfr1_BO4yGF1hr0Pqw1dK3YiP": {
+    "userId": "AouwbGt2OkVWX637oNjbBoURZfr1",
+    "matchId": "BO4yGF1hr0Pqw1dK3YiP",
+    "golsCasa": 0,
+    "golsFora": 2,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782618868,
+      "_nanoseconds": 785000000
+    },
+    "updatedAt": {
+      "_seconds": 1782618868,
+      "_nanoseconds": 785000000
+    }
+  },
+  "AouwbGt2OkVWX637oNjbBoURZfr1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "AouwbGt2OkVWX637oNjbBoURZfr1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1782446827,
+      "_nanoseconds": 699000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "AouwbGt2OkVWX637oNjbBoURZfr1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "AouwbGt2OkVWX637oNjbBoURZfr1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "createdAt": {
+      "_seconds": 1782049125,
+      "_nanoseconds": 363000000
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "C8U8KVR6vpNBxSMAlysxf4vlTZ72_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "C8U8KVR6vpNBxSMAlysxf4vlTZ72",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1782267617,
+      "_nanoseconds": 139000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 10
+  },
+  "C8U8KVR6vpNBxSMAlysxf4vlTZ72_gTYSpfejCsDloLYB5bYv": {
+    "userId": "C8U8KVR6vpNBxSMAlysxf4vlTZ72",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1781831004,
+      "_nanoseconds": 70000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "FKqcxRm6RJehXqd7vtj1l8lev2q1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "FKqcxRm6RJehXqd7vtj1l8lev2q1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 3,
+    "golsFora": 2,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782476841,
+      "_nanoseconds": 298000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    }
+  },
+  "FKqcxRm6RJehXqd7vtj1l8lev2q1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "FKqcxRm6RJehXqd7vtj1l8lev2q1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 1,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1782261708,
+      "_nanoseconds": 743000000
+    },
+    "updatedAt": {
+      "_seconds": 1782356923,
+      "_nanoseconds": 430000000
+    },
+    "pontos": 10
+  },
+  "UDBDD77gRYN1PHjy9Ifn1CLdLpr1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "UDBDD77gRYN1PHjy9Ifn1CLdLpr1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782484226,
+      "_nanoseconds": 501000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "UDBDD77gRYN1PHjy9Ifn1CLdLpr1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "UDBDD77gRYN1PHjy9Ifn1CLdLpr1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 0,
+    "golsFora": 1,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782149740,
+      "_nanoseconds": 174000000
+    },
+    "updatedAt": {
+      "_seconds": 1782356923,
+      "_nanoseconds": 430000000
+    }
+  },
+  "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 2,
+    "golsFora": 4,
+    "createdAt": {
+      "_seconds": 1782493376,
+      "_nanoseconds": 10000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3_gTYSpfejCsDloLYB5bYv": {
+    "userId": "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782311378,
+      "_nanoseconds": 446000000
+    },
+    "updatedAt": {
+      "_seconds": 1782356923,
+      "_nanoseconds": 430000000
+    }
+  },
+  "X01ZVT58uCaivcQ6EQDgzmk1Kde2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "X01ZVT58uCaivcQ6EQDgzmk1Kde2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 2,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1781784714,
+      "_nanoseconds": 8000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "YIX5tEPHJ0MCraQ2wsKDDad9CYp1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "YIX5tEPHJ0MCraQ2wsKDDad9CYp1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1782499456,
+      "_nanoseconds": 794000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "YIX5tEPHJ0MCraQ2wsKDDad9CYp1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "YIX5tEPHJ0MCraQ2wsKDDad9CYp1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 2,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1781809103,
+      "_nanoseconds": 441000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "YNq9o3BxsQRDPXS7Fw0cSyCxghB2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "YNq9o3BxsQRDPXS7Fw0cSyCxghB2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1781914938,
+      "_nanoseconds": 824000000
+    },
+    "updatedAt": {
+      "_seconds": 1781922764,
+      "_nanoseconds": 907000000
+    },
+    "pontos": 0
+  },
+  "d1YOoxcFUiU6cWdc19pfLOq7rV52_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "d1YOoxcFUiU6cWdc19pfLOq7rV52",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 2,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782483142,
+      "_nanoseconds": 124000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "d1YOoxcFUiU6cWdc19pfLOq7rV52_gTYSpfejCsDloLYB5bYv": {
+    "userId": "d1YOoxcFUiU6cWdc19pfLOq7rV52",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1782007344,
+      "_nanoseconds": 582000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "dLwIFDvXd8WKb7YTqqw14twoXU82_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "dLwIFDvXd8WKb7YTqqw14twoXU82",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 3,
+    "createdAt": {
+      "_seconds": 1782468259,
+      "_nanoseconds": 406000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "dLwIFDvXd8WKb7YTqqw14twoXU82_gTYSpfejCsDloLYB5bYv": {
+    "userId": "dLwIFDvXd8WKb7YTqqw14twoXU82",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1781993089,
+      "_nanoseconds": 245000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "f1LkMMl922bYI0AzUgzlxbcLb0F3_gTYSpfejCsDloLYB5bYv": {
+    "userId": "f1LkMMl922bYI0AzUgzlxbcLb0F3",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1781788523,
+      "_nanoseconds": 576000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "g2XYqDwNViYUamVO7EsPUQKunG43_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "g2XYqDwNViYUamVO7EsPUQKunG43",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1781835159,
+      "_nanoseconds": 41000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "g2XYqDwNViYUamVO7EsPUQKunG43_gTYSpfejCsDloLYB5bYv": {
+    "userId": "g2XYqDwNViYUamVO7EsPUQKunG43",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 2,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1781834883,
+      "_nanoseconds": 207000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "j2qOw7rAUXfMaBlXWtxVLex27p92_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "j2qOw7rAUXfMaBlXWtxVLex27p92",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1781977048,
+      "_nanoseconds": 131000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "j2qOw7rAUXfMaBlXWtxVLex27p92_gTYSpfejCsDloLYB5bYv": {
+    "userId": "j2qOw7rAUXfMaBlXWtxVLex27p92",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1781976288,
+      "_nanoseconds": 534000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "kUtvERXBeZUG8yjxzM1FhtiB4af2_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "kUtvERXBeZUG8yjxzM1FhtiB4af2",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 1,
+    "golsFora": 4,
+    "createdAt": {
+      "_seconds": 1782494535,
+      "_nanoseconds": 710000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "kUtvERXBeZUG8yjxzM1FhtiB4af2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "kUtvERXBeZUG8yjxzM1FhtiB4af2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1782020513,
+      "_nanoseconds": 906000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "qjXKhgDBpYOnPmEb55eo9Wns6vq2_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "qjXKhgDBpYOnPmEb55eo9Wns6vq2",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 2,
+    "golsFora": 4,
+    "createdAt": {
+      "_seconds": 1782447434,
+      "_nanoseconds": 125000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "qjXKhgDBpYOnPmEb55eo9Wns6vq2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "qjXKhgDBpYOnPmEb55eo9Wns6vq2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 1,
+    "createdAt": {
+      "_seconds": 1782020675,
+      "_nanoseconds": 731000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  },
+  "rmJ3vpKyMwWUGYD4sGptYNdIo3m1_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "rmJ3vpKyMwWUGYD4sGptYNdIo3m1",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 2,
+    "golsFora": 4,
+    "createdAt": {
+      "_seconds": 1782426079,
+      "_nanoseconds": 707000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "rmJ3vpKyMwWUGYD4sGptYNdIo3m1_gTYSpfejCsDloLYB5bYv": {
+    "userId": "rmJ3vpKyMwWUGYD4sGptYNdIo3m1",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 3,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1782095043,
+      "_nanoseconds": 59000000
+    },
+    "updatedAt": {
+      "_seconds": 1782180556,
+      "_nanoseconds": 639000000
+    },
+    "pontos": 0
+  },
+  "vmGhT1kTORffK8RczLIzD8jnudc2_6ZouZv8cpG86Pm6sEBZF": {
+    "userId": "vmGhT1kTORffK8RczLIzD8jnudc2",
+    "matchId": "6ZouZv8cpG86Pm6sEBZF",
+    "golsCasa": 0,
+    "golsFora": 3,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782609312,
+      "_nanoseconds": 419000000
+    },
+    "updatedAt": {
+      "_seconds": 1782609312,
+      "_nanoseconds": 419000000
+    }
+  },
+  "vmGhT1kTORffK8RczLIzD8jnudc2_P6dgUKxlYsSFKFS26I8o": {
+    "userId": "vmGhT1kTORffK8RczLIzD8jnudc2",
+    "matchId": "P6dgUKxlYsSFKFS26I8o",
+    "golsCasa": 0,
+    "golsFora": 2,
+    "pontos": 0,
+    "createdAt": {
+      "_seconds": 1782609315,
+      "_nanoseconds": 932000000
+    },
+    "updatedAt": {
+      "_seconds": 1782609315,
+      "_nanoseconds": 932000000
+    }
+  },
+  "vmGhT1kTORffK8RczLIzD8jnudc2_WPkRIdhXWiX9s9jwE22k": {
+    "userId": "vmGhT1kTORffK8RczLIzD8jnudc2",
+    "matchId": "WPkRIdhXWiX9s9jwE22k",
+    "golsCasa": 0,
+    "golsFora": 2,
+    "createdAt": {
+      "_seconds": 1782467702,
+      "_nanoseconds": 467000000
+    },
+    "updatedAt": {
+      "_seconds": 1782507859,
+      "_nanoseconds": 676000000
+    },
+    "pontos": 0
+  },
+  "vmGhT1kTORffK8RczLIzD8jnudc2_gTYSpfejCsDloLYB5bYv": {
+    "userId": "vmGhT1kTORffK8RczLIzD8jnudc2",
+    "matchId": "gTYSpfejCsDloLYB5bYv",
+    "golsCasa": 2,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1782056166,
+      "_nanoseconds": 530000000
+    },
+    "updatedAt": {
+      "_seconds": 1782065145,
+      "_nanoseconds": 830000000
+    },
+    "pontos": 0
+  }
+}

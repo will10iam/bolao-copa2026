@@ -1,0 +1,48 @@
+{
+  "name": "bolao-copa-2026",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "import:matches": "tsx scripts/importMatches.ts",
+    "reset:bolao": "tsx scripts/resetBolao.ts",
+    "recalcular:pontos": "tsx scripts/recalcularPontos.ts",
+    "remove:fcm": "tsx scripts/removeFCMTokens.ts",
+    "clean:matches": "tsx scripts/cleanGenericMatches.ts",
+    "reconcile": "tsx scripts/reconcileMatchIds.ts",
+    "backup:local": "tsx scripts/backupLocal.ts",
+    "restore:local": "tsx scripts/restoreLocal.ts",
+    "restore:recovery": "tsx scripts/restoreFromRecovery.ts"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "firebase": "^10.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@typescript-eslint/eslint-plugin": "^7.11.0",
+    "@typescript-eslint/parser": "^7.11.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.7",
+    "firebase-admin": "^12.1.1",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.12",
+    "vite-plugin-pwa": "^0.20.0",
+    "workbox-core": "^7.4.1",
+    "workbox-precaching": "^7.4.1",
+    "workbox-window": "^7.1.0"
+  }
+}

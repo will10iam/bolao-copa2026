@@ -1,0 +1,95 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // ---------------------------------------------------------
+    // users/{uid}
+    // ---------------------------------------------------------
+    match /users/{uid} {
+      allow read: if isSignedIn();
+
+      // Criação do próprio documento no cadastro (role/pontuação fixos)
+      allow create: if isOwner(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.role == 'user'
+        && request.resource.data.pontuacaoTotal == 0;
+
+      // Usuário pode atualizar apenas seu próprio nome/email;
+      // não pode alterar role nem pontuacaoTotal.
+      allow update: if isAdmin()
+        || (isOwner(uid)
+            && request.resource.data.role == resource.data.role
+            && request.resource.data.pontuacaoTotal == resource.data.pontuacaoTotal);
+
+      allow delete: if false;
+    }
+
+    // ---------------------------------------------------------
+    // matches/{matchId}
+    // ---------------------------------------------------------
+    match /matches/{matchId} {
+      allow read: if isSignedIn();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // ---------------------------------------------------------
+    // predictions/{predictionId}
+    // ---------------------------------------------------------
+    match /predictions/{predictionId} {
+      allow read: if isSignedIn();
+
+      allow create: if isOwner(request.resource.data.userId)
+        && request.resource.data.pontos == 0;
+
+      // Usuário só edita seu palpite; não pode alterar pontos
+      // (cálculo é feito pela Cloud Function processMatchResult).
+      allow update: if isAdmin()
+        || (isOwner(resource.data.userId)
+            && request.resource.data.userId == resource.data.userId
+            && request.resource.data.matchId == resource.data.matchId
+            && request.resource.data.pontos == resource.data.pontos);
+
+      allow delete: if isAdmin();
+    }
+
+    // ---------------------------------------------------------
+    // tournament_predictions/{uid}
+    // ---------------------------------------------------------
+    match /tournament_predictions/{uid} {
+      allow read: if isSignedIn();
+
+      allow create: if isOwner(uid)
+        && !('pontosBonus' in request.resource.data);
+
+      // Usuário pode editar campeao/vice/artilheiro, mas nunca pontosBonus
+      // (calculado pela Cloud Function processTournamentResult).
+      allow update: if isAdmin()
+        || (isOwner(uid)
+            && request.resource.data.get('pontosBonus', 0) == resource.data.get('pontosBonus', 0));
+
+      allow delete: if false;
+    }
+
+    // ---------------------------------------------------------
+    // tournament_result/{docId}
+    // ---------------------------------------------------------
+    match /tournament_result/{docId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+  }
+}

@@ -1,0 +1,47 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+.emoji {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.question {
+  font-size: var(--text-lg);
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.question strong {
+  color: var(--accent);
+}
+
+.hint {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+@media (min-width: 400px) {
+  .actions {
+    flex-direction: row;
+  }
+}

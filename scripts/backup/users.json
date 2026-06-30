@@ -1,0 +1,396 @@
+{
+  "06gjtFqD8EVIdspTmxhkdUHk73c2": {
+    "uid": "06gjtFqD8EVIdspTmxhkdUHk73c2",
+    "nome": "Will",
+    "email": "developwill1@gmail.com",
+    "role": "admin",
+    "createdAt": {
+      "_seconds": 1781383089,
+      "_nanoseconds": 0
+    },
+    "aceitaPix": true,
+    "photoURL": "https://firebasestorage.googleapis.com/v0/b/bolao-copa-c9a49.firebasestorage.app/o/avatars%2F06gjtFqD8EVIdspTmxhkdUHk73c2?alt=media&token=b2bbe822-3a32-4a49-86e8-c766d2d4a998",
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "0ED5ufR4lYOIcqn0dRXGYJoRxHT2": {
+    "uid": "0ED5ufR4lYOIcqn0dRXGYJoRxHT2",
+    "nome": "Rodolfo Henrique Simião",
+    "email": "rodolfo.simiao@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781770355,
+      "_nanoseconds": 666000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "15rQBbgTEVSenSBQ4PNZw4nanT92": {
+    "uid": "15rQBbgTEVSenSBQ4PNZw4nanT92",
+    "nome": "Will 2",
+    "email": "wiiliamb@hotmail.com",
+    "role": "user",
+    "pontuacaoTotal": 0,
+    "createdAt": {
+      "_seconds": 1782059425,
+      "_nanoseconds": 471000000
+    },
+    "aceitaPix": false,
+    "exactScores": 0,
+    "correctWinners": 0
+  },
+  "3v7yT2n631QPDzGRH7JEcggZ4323": {
+    "uid": "3v7yT2n631QPDzGRH7JEcggZ4323",
+    "nome": "Guilherme Bueno",
+    "email": "gui.fonsecab05@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1782419846,
+      "_nanoseconds": 253000000
+    },
+    "aceitaPix": false,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "5BzHf6fv5QfEDayMUFjOH7AQyCl1": {
+    "uid": "5BzHf6fv5QfEDayMUFjOH7AQyCl1",
+    "nome": "Agnaldo Da Silva",
+    "email": "ssilvaagnaldo@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781785939,
+      "_nanoseconds": 11000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "7NDCHBZ1UIR1e8PodeVBtSWBiJg1": {
+    "uid": "7NDCHBZ1UIR1e8PodeVBtSWBiJg1",
+    "nome": "Breno Taira Brunheti",
+    "email": "tairabreno39@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781829676,
+      "_nanoseconds": 150000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "A05qOy9BqKO7aCbp4xGFlORCoM53": {
+    "uid": "A05qOy9BqKO7aCbp4xGFlORCoM53",
+    "nome": "Matheus Alves",
+    "email": "ev.matheusalves@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1782233383,
+      "_nanoseconds": 183000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "AouwbGt2OkVWX637oNjbBoURZfr1": {
+    "uid": "AouwbGt2OkVWX637oNjbBoURZfr1",
+    "nome": "Pablo Ribeiro",
+    "email": "pabloribeirosouza270610@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781776132,
+      "_nanoseconds": 331000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "C8U8KVR6vpNBxSMAlysxf4vlTZ72": {
+    "uid": "C8U8KVR6vpNBxSMAlysxf4vlTZ72",
+    "nome": "SIDNEY",
+    "email": "diney_2007robinho@hotmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781772116,
+      "_nanoseconds": 967000000
+    },
+    "aceitaPix": true,
+    "exactScores": 1,
+    "correctWinners": 0,
+    "pontuacaoTotal": 10
+  },
+  "FKqcxRm6RJehXqd7vtj1l8lev2q1": {
+    "uid": "FKqcxRm6RJehXqd7vtj1l8lev2q1",
+    "nome": "Samuel Berbet",
+    "email": "samuelberbet419@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781567299,
+      "_nanoseconds": 403000000
+    },
+    "aceitaPix": true,
+    "exactScores": 1,
+    "correctWinners": 0,
+    "pontuacaoTotal": 10
+  },
+  "Fxd6Z02Re7TnKaqIQL4Ce0RY4S93": {
+    "uid": "Fxd6Z02Re7TnKaqIQL4Ce0RY4S93",
+    "nome": "Nichollas Cristan de Lima",
+    "email": "nichollout12@gmail.com",
+    "role": "user",
+    "pontuacaoTotal": 0,
+    "createdAt": {
+      "_seconds": 1781791551,
+      "_nanoseconds": 840000000
+    },
+    "exactScores": 0,
+    "correctWinners": 0
+  },
+  "RWkGJbBdS5ekzr4QmFnykjPWB3y2": {
+    "uid": "RWkGJbBdS5ekzr4QmFnykjPWB3y2",
+    "nome": "Thiago Nunes Farias",
+    "email": "thiagofarias2114@gmail.com",
+    "role": "user",
+    "pontuacaoTotal": 0,
+    "createdAt": {
+      "_seconds": 1781793293,
+      "_nanoseconds": 747000000
+    },
+    "exactScores": 0,
+    "correctWinners": 0
+  },
+  "UDBDD77gRYN1PHjy9Ifn1CLdLpr1": {
+    "uid": "UDBDD77gRYN1PHjy9Ifn1CLdLpr1",
+    "nome": "Eduardo Mettitier",
+    "email": "eduardosmettitier@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781783198,
+      "_nanoseconds": 718000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3": {
+    "uid": "Wj9Wba8YsYh8y7uSYdSXWcuXaxG3",
+    "nome": "Laís Monteiro",
+    "email": "lais63846@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1782058930,
+      "_nanoseconds": 428000000
+    },
+    "aceitaPix": true,
+    "photoURL": "https://firebasestorage.googleapis.com/v0/b/bolao-copa-c9a49.firebasestorage.app/o/avatars%2FWj9Wba8YsYh8y7uSYdSXWcuXaxG3?alt=media&token=8ae29863-e0cf-4058-95df-4f4521a601bf",
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "X01ZVT58uCaivcQ6EQDgzmk1Kde2": {
+    "uid": "X01ZVT58uCaivcQ6EQDgzmk1Kde2",
+    "nome": "Yuri Corrêa",
+    "email": "yurihl.correa@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781735368,
+      "_nanoseconds": 242000000
+    },
+    "aceitaPix": false,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "YIX5tEPHJ0MCraQ2wsKDDad9CYp1": {
+    "uid": "YIX5tEPHJ0MCraQ2wsKDDad9CYp1",
+    "nome": "Vítor Facini Batista",
+    "email": "vitorfacinibatista@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781754916,
+      "_nanoseconds": 80000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "YNq9o3BxsQRDPXS7Fw0cSyCxghB2": {
+    "uid": "YNq9o3BxsQRDPXS7Fw0cSyCxghB2",
+    "nome": "Jackson Simão Ferreira dos Santos",
+    "email": "Jacksera22@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781814359,
+      "_nanoseconds": 839000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "d1YOoxcFUiU6cWdc19pfLOq7rV52": {
+    "uid": "d1YOoxcFUiU6cWdc19pfLOq7rV52",
+    "nome": "Maria Amália",
+    "email": "mariaamalia.pelicari@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781403973,
+      "_nanoseconds": 668000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "dLwIFDvXd8WKb7YTqqw14twoXU82": {
+    "uid": "dLwIFDvXd8WKb7YTqqw14twoXU82",
+    "nome": "Pierry",
+    "email": "pierrylpassos@gmail.con",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781816379,
+      "_nanoseconds": 35000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "f1LkMMl922bYI0AzUgzlxbcLb0F3": {
+    "uid": "f1LkMMl922bYI0AzUgzlxbcLb0F3",
+    "nome": "Davi",
+    "email": "davipelissari96@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781750259,
+      "_nanoseconds": 838000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "g2XYqDwNViYUamVO7EsPUQKunG43": {
+    "uid": "g2XYqDwNViYUamVO7EsPUQKunG43",
+    "nome": "Guilherme Geraldo",
+    "email": "guilherme@rplus.com.br",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781834540,
+      "_nanoseconds": 619000000
+    },
+    "aceitaPix": false,
+    "photoURL": "https://firebasestorage.googleapis.com/v0/b/bolao-copa-c9a49.firebasestorage.app/o/avatars%2Fg2XYqDwNViYUamVO7EsPUQKunG43?alt=media&token=bf5012da-0711-4e29-8c49-5152f7c0ddf3",
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "j2qOw7rAUXfMaBlXWtxVLex27p92": {
+    "uid": "j2qOw7rAUXfMaBlXWtxVLex27p92",
+    "nome": "Phelipe Silva",
+    "email": "phelipefe_2011@outlook.com.br",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781750017,
+      "_nanoseconds": 583000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "kUtvERXBeZUG8yjxzM1FhtiB4af2": {
+    "uid": "kUtvERXBeZUG8yjxzM1FhtiB4af2",
+    "nome": "laura",
+    "email": "laura_vigilato@hotmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781826250,
+      "_nanoseconds": 291000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "pJnhvKmxslM58ePxrW7hhnneuYf1": {
+    "uid": "pJnhvKmxslM58ePxrW7hhnneuYf1",
+    "nome": "Anna Beatriz Bellodi",
+    "email": "anna.beatrizbellodi@gmail.com",
+    "role": "user",
+    "pontuacaoTotal": 0,
+    "createdAt": {
+      "_seconds": 1782508989,
+      "_nanoseconds": 992000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0
+  },
+  "qjXKhgDBpYOnPmEb55eo9Wns6vq2": {
+    "uid": "qjXKhgDBpYOnPmEb55eo9Wns6vq2",
+    "nome": "Gabriel Carvalho",
+    "email": "criva.gabriel22@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781743919,
+      "_nanoseconds": 373000000
+    },
+    "aceitaPix": true,
+    "photoURL": "https://firebasestorage.googleapis.com/v0/b/bolao-copa-c9a49.firebasestorage.app/o/avatars%2FqjXKhgDBpYOnPmEb55eo9Wns6vq2?alt=media&token=e5a6eb8e-f40a-438b-b19d-dd59128f1aa4",
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "qoBPpnyYCHQNlDBSw84N9v3wtEl1": {
+    "uid": "qoBPpnyYCHQNlDBSw84N9v3wtEl1",
+    "nome": "Kauã costa",
+    "email": "kauancmegaphone341@gmail.com",
+    "role": "user",
+    "pontuacaoTotal": 0,
+    "createdAt": {
+      "_seconds": 1781789201,
+      "_nanoseconds": 398000000
+    },
+    "aceitaPix": false,
+    "exactScores": 0,
+    "correctWinners": 0
+  },
+  "rmJ3vpKyMwWUGYD4sGptYNdIo3m1": {
+    "uid": "rmJ3vpKyMwWUGYD4sGptYNdIo3m1",
+    "nome": "Enzo Brunheti",
+    "email": "enzobrunheti52@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1782094953,
+      "_nanoseconds": 772000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  },
+  "vmGhT1kTORffK8RczLIzD8jnudc2": {
+    "uid": "vmGhT1kTORffK8RczLIzD8jnudc2",
+    "nome": "Leo Berbet",
+    "email": "leeoberbet.01@gmail.com",
+    "role": "user",
+    "createdAt": {
+      "_seconds": 1781404405,
+      "_nanoseconds": 974000000
+    },
+    "aceitaPix": true,
+    "exactScores": 0,
+    "correctWinners": 0,
+    "pontuacaoTotal": 0
+  }
+}

@@ -1,0 +1,19 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /avatars/{uid} {
+      // Leitura pública (para exibir fotos no ranking/perfil)
+      allow read: if request.auth != null;
+
+      // Escrita: só o próprio usuário, imagem até 2MB
+      allow write: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.size < 2 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+
+      // Exclusão: só o próprio usuário
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

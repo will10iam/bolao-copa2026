@@ -1,0 +1,13 @@
+.image {
+  width: 32px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.emoji {
+  font-size: var(--text-2xl);
+  line-height: 1;
+  flex-shrink: 0;
+}

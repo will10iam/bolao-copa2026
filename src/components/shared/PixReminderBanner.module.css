@@ -1,0 +1,32 @@
+.banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  background-color: var(--amber-dim);
+  border: 1px solid var(--amber);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.banner:hover {
+  background-color: rgba(245, 158, 11, 0.2);
+}
+
+.icon {
+  font-size: var(--text-lg);
+  flex-shrink: 0;
+}
+
+.text {
+  font-size: var(--text-sm);
+  color: var(--amber);
+  line-height: 1.4;
+}
+
+.text strong {
+  color: var(--text-primary);
+}

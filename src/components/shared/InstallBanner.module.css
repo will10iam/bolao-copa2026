@@ -1,0 +1,101 @@
+.banner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  background: linear-gradient(135deg, rgba(59,130,246,0.1) 0%, rgba(132,204,22,0.08) 100%);
+  border: 1px solid var(--blue);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.icon {
+  font-size: var(--text-2xl);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--text-sm);
+  color: var(--blue);
+  line-height: 1.4;
+}
+
+.subtitle {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.closeBtn {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  flex-shrink: 0;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition);
+  margin-top: -2px;
+}
+
+.closeBtn:hover {
+  color: var(--text-primary);
+}
+
+.stepsToggle {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--blue);
+  text-align: left;
+  padding: var(--space-1) 0;
+  transition: opacity var(--transition);
+}
+
+.stepsToggle:hover {
+  opacity: 0.8;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-top: var(--space-1);
+  border-top: 1px solid rgba(59,130,246,0.2);
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.stepNum {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: 50%;
+  background-color: var(--blue-dim);
+  color: var(--blue);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  flex-shrink: 0;
+}
