@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { Card } from '@/components/ui'
-import { StatCard, GameRow, OpeningNotice, PrizeBanner, PixReminderBanner, NotificationPrompt, InstallBanner } from '@/components/shared'
+import { StatCard, GameRow, OpeningNotice, PrizeBanner, PixReminderBanner, InstallBanner } from '@/components/shared'
 import { useAuth } from '@/features/auth'
 import { useRanking } from '@/hooks/useRanking'
 import { useMatches } from '@/hooks/useMatches'
@@ -45,7 +45,6 @@ export function DashboardPage() {
       </header>
 
       <InstallBanner />
-      <NotificationPrompt />
       <PixReminderBanner />
       <OpeningNotice />
 

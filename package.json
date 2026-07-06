@@ -16,7 +16,9 @@
     "reconcile": "tsx scripts/reconcileMatchIds.ts",
     "backup:local": "tsx scripts/backupLocal.ts",
     "restore:local": "tsx scripts/restoreLocal.ts",
-    "restore:recovery": "tsx scripts/restoreFromRecovery.ts"
+    "restore:recovery": "tsx scripts/restoreFromRecovery.ts",
+    "fix:generic-teams": "tsx scripts/fixGenericTeams.ts",
+    "revert:generic-teams": "tsx scripts/revertGenericTeams.ts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

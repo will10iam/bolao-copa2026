@@ -1,6 +1,7 @@
 import type { Timestamp } from 'firebase/firestore'
 
 export type UserRole = 'user' | 'admin'
+export type Classificado = 'timeCasa' | 'timeFora'
 
 export interface AppUser {
   uid: string
@@ -12,6 +13,7 @@ export interface AppUser {
   photoURL?: string | null
   exactScores?: number
   correctWinners?: number
+  drawAdvances?: number
   createdAt: Timestamp
 }
 
@@ -27,9 +29,12 @@ export interface Match {
   dataHora: Timestamp
   timeCasa: TeamInfo
   timeFora: TeamInfo
+  /** Placar FINAL (incluindo prorrogação, se houve) */
   golsCasa: number | null
   golsFora: number | null
   encerrado: boolean
+  /** Preenchido quando o placar final empata — quem venceu nos pênaltis */
+  classificado?: Classificado | null
   createdAt: Timestamp
 }
 
@@ -39,6 +44,8 @@ export interface Prediction {
   matchId: string
   golsCasa: number
   golsFora: number
+  /** Preenchido quando o usuário aposta empate — quem vence nos pênaltis */
+  classificado?: Classificado | null
   pontos: number
   createdAt: Timestamp
   updatedAt: Timestamp

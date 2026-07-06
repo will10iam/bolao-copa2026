@@ -1,0 +1,3267 @@
+{
+  "09GqGsrRNaqZGbenrXJm": {
+    "fase": "Group G - Rodada 5",
+    "dataHora": {
+      "_seconds": 1781550000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Belgium",
+      "sigla": "BEL",
+      "escudo": "https://flagcdn.com/w80/be.png"
+    },
+    "timeFora": {
+      "nome": "Egypt",
+      "sigla": "EGY",
+      "escudo": "https://flagcdn.com/w80/eg.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 488000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "0GXNPHwwjUy23IlE6SFw": {
+    "fase": "Group A - Rodada 1",
+    "dataHora": {
+      "_seconds": 1781229600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "timeFora": {
+      "nome": "Czech Republic",
+      "sigla": "CZE",
+      "escudo": "https://flagcdn.com/w80/cz.png"
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 136000000
+    }
+  },
+  "0fmc4hfJUEOFEsINPHyY": {
+    "fase": "Quarter-final",
+    "dataHora": {
+      "_seconds": 1783803600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W91",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W92",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 180000000
+    }
+  },
+  "1D9BzL49aIbOrBm0067E": {
+    "fase": "Group J - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782612000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Algeria",
+      "sigla": "ALG",
+      "escudo": "https://flagcdn.com/w80/dz.png"
+    },
+    "timeFora": {
+      "nome": "Austria",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/at.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 97000000
+    },
+    "golsCasa": 3,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "1Nsh60Ljcp88H0sy4w6O": {
+    "fase": "Group E - Rodada 10",
+    "dataHora": {
+      "_seconds": 1781985600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Germany",
+      "sigla": "GER",
+      "escudo": "https://flagcdn.com/w80/de.png"
+    },
+    "timeFora": {
+      "nome": "Ivory Coast",
+      "sigla": "CIV",
+      "escudo": "https://flagcdn.com/w80/ci.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 184000000
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "1QJmfBBL8ATP4uC7gO5l": {
+    "fase": "Group J - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782612000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Jordan",
+      "sigla": "JOR",
+      "escudo": "https://flagcdn.com/w80/jo.png"
+    },
+    "timeFora": {
+      "nome": "Argentina",
+      "sigla": "ARG",
+      "escudo": "https://flagcdn.com/w80/ar.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 131000000
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "1yvsLznJF4yRBG2CyJJv": {
+    "fase": "Group D - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782439200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "timeFora": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 2,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 472000000
+    }
+  },
+  "2EiJ5AeUU5ajiHNZyYfq": {
+    "fase": "Group D - Rodada 2",
+    "dataHora": {
+      "_seconds": 1781312400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "timeFora": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "golsCasa": 4,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 318000000
+    }
+  },
+  "2F8yN58sSRIQ3LBamyoA": {
+    "fase": "Group E - Rodada 4",
+    "dataHora": {
+      "_seconds": 1781478000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ivory Coast",
+      "sigla": "CIV",
+      "escudo": "https://flagcdn.com/w80/ci.png"
+    },
+    "timeFora": {
+      "nome": "Ecuador",
+      "sigla": "ECU",
+      "escudo": "https://flagcdn.com/w80/ec.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 149000000
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "42VLr7vWMrbKY2ODLBQz": {
+    "fase": "Group K - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782603000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Colombia",
+      "sigla": "COL",
+      "escudo": "https://flagcdn.com/w80/co.png"
+    },
+    "timeFora": {
+      "nome": "Portugal",
+      "sigla": "POR",
+      "escudo": "https://flagcdn.com/w80/pt.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 259000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "4s9rOq4CvB3Z94Mre58v": {
+    "fase": "Group C - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782338400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Scotland",
+      "sigla": "SCO",
+      "escudo": "https://flagcdn.com/w80/gb-sct.png"
+    },
+    "timeFora": {
+      "nome": "Brazil",
+      "sigla": "BRA",
+      "escudo": "https://flagcdn.com/w80/br.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 869000000
+    },
+    "golsCasa": 0,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "5jz4DE1IhGt15nlZrnra": {
+    "fase": "Quarter-final",
+    "dataHora": {
+      "_seconds": 1783710000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W93",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W94",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 158000000
+    }
+  },
+  "5kLiSJ5uT0HZCeWqbbkS": {
+    "fase": "Final",
+    "dataHora": {
+      "_seconds": 1784487600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W101",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W102",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 296000000
+    }
+  },
+  "6BoVkGgDOLs7ITFzPaa1": {
+    "fase": "Group I - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782162000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "France",
+      "sigla": "FRA",
+      "escudo": "https://flagcdn.com/w80/fr.png"
+    },
+    "timeFora": {
+      "nome": "Iraq",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/iq.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 882000000
+    },
+    "golsFora": 0,
+    "golsCasa": 3,
+    "encerrado": true
+  },
+  "6Ft5VrNdl5Ne3wekjfqd": {
+    "fase": "Group L - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782594000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Croatia",
+      "sigla": "CRO",
+      "escudo": "https://flagcdn.com/w80/hr.png"
+    },
+    "timeFora": {
+      "nome": "Ghana",
+      "sigla": "GHA",
+      "escudo": "https://flagcdn.com/w80/gh.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 439000000
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "6LHULOHRR6xgwpzoCvLw": {
+    "fase": "Quarter-final",
+    "dataHora": {
+      "_seconds": 1783818000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W95",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W96",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 429000000
+    }
+  },
+  "6Mr6hNJYXhDIh2BKh5Kq": {
+    "fase": "Group H - Rodada 5",
+    "dataHora": {
+      "_seconds": 1781560800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Saudi Arabia",
+      "sigla": "KSA",
+      "escudo": "https://flagcdn.com/w80/sa.png"
+    },
+    "timeFora": {
+      "nome": "Uruguay",
+      "sigla": "URU",
+      "escudo": "https://flagcdn.com/w80/uy.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 699000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "7OQHA02E8kw7il7JsB5H": {
+    "fase": "Group A - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782349200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Czech Republic",
+      "sigla": "CZE",
+      "escudo": "https://flagcdn.com/w80/cz.png"
+    },
+    "timeFora": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 3,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 125000000
+    }
+  },
+  "85rtRrpHWHzEPIheu4Wa": {
+    "fase": "Group D - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782439200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "timeFora": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 87000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "8gkLcSq8LBzkUDBUyVUh": {
+    "fase": "Group D - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781409600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "timeFora": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 952000000
+    },
+    "golsCasa": 2,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "90hcQonmSI3amRVVdZXn": {
+    "fase": "Group I - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782172800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Norway",
+      "sigla": "NOR",
+      "escudo": "https://flagcdn.com/w80/no.png"
+    },
+    "timeFora": {
+      "nome": "Senegal",
+      "sigla": "SEN",
+      "escudo": "https://flagcdn.com/w80/sn.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 2,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 887000000
+    }
+  },
+  "97g8Vpeid2a26x6YadsT": {
+    "fase": "Group I - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782500400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Senegal",
+      "sigla": "SEN",
+      "escudo": "https://flagcdn.com/w80/sn.png"
+    },
+    "timeFora": {
+      "nome": "Iraq",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/iq.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 969000000
+    },
+    "golsFora": 0,
+    "golsCasa": 5,
+    "encerrado": true
+  },
+  "9U0jdOKPEH2UeVIEG9td": {
+    "fase": "Group A - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782349200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Czech Republic",
+      "sigla": "CZE",
+      "escudo": "https://flagcdn.com/w80/cz.png"
+    },
+    "timeFora": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 341000000
+    },
+    "golsCasa": 0,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "AH0QnLR5pd27BCPosLLY": {
+    "fase": "Group L - Rodada 13",
+    "dataHora": {
+      "_seconds": 1782244800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "England",
+      "sigla": "ENG",
+      "escudo": "https://flagcdn.com/w80/gb-eng.png"
+    },
+    "timeFora": {
+      "nome": "Ghana",
+      "sigla": "GHA",
+      "escudo": "https://flagcdn.com/w80/gh.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 360000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "AgTfblMYzDbk5EetOgKE": {
+    "fase": "Group J - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782183600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Jordan",
+      "sigla": "JOR",
+      "escudo": "https://flagcdn.com/w80/jo.png"
+    },
+    "timeFora": {
+      "nome": "Algeria",
+      "sigla": "ALG",
+      "escudo": "https://flagcdn.com/w80/dz.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 2,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 980000000
+    }
+  },
+  "Bef1BAh2A4NElL7VsoiF": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782838800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ivory Coast",
+      "sigla": "CIV",
+      "escudo": "https://flagcdn.com/w80/ci.png"
+    },
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 226000000
+    },
+    "timeFora": {
+      "nome": "Norway",
+      "sigla": "NOR",
+      "escudo": "https://flagcdn.com/w80/no.png"
+    },
+    "classificado": null,
+    "golsCasa": 1,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "BzbdmOW0ha1MnZ8UpcUd": {
+    "fase": "Group G - Rodada 11",
+    "dataHora": {
+      "_seconds": 1782068400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Belgium",
+      "sigla": "BEL",
+      "escudo": "https://flagcdn.com/w80/be.png"
+    },
+    "timeFora": {
+      "nome": "Iran",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/ir.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 550000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "C0u6hoIFF319MZCuOitd": {
+    "fase": "Group E - Rodada 10",
+    "dataHora": {
+      "_seconds": 1782000000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ecuador",
+      "sigla": "ECU",
+      "escudo": "https://flagcdn.com/w80/ec.png"
+    },
+    "timeFora": {
+      "nome": "Curaçao",
+      "sigla": "CUW",
+      "escudo": "https://flagcdn.com/w80/cw.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 212000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "CjYhc3ItnGMkPn2uxQ9i": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783281600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W76",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W78",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 962000000
+    }
+  },
+  "CuWI8hr8FmhuFh0Vur5S": {
+    "fase": "Semi-final",
+    "dataHora": {
+      "_seconds": 1784055600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W97",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W98",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 227000000
+    }
+  },
+  "D46GXIthSOHh14kTCYzj": {
+    "fase": "Group G - Rodada 5",
+    "dataHora": {
+      "_seconds": 1781571600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Iran",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/ir.png"
+    },
+    "timeFora": {
+      "nome": "New Zealand",
+      "sigla": "NZL",
+      "escudo": "https://flagcdn.com/w80/nz.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 525000000
+    },
+    "golsCasa": 2,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "DEFwLYRmdfDwNUUOa08x": {
+    "fase": "Group F - Rodada 4",
+    "dataHora": {
+      "_seconds": 1781488800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Sweden",
+      "sigla": "SWE",
+      "escudo": "https://flagcdn.com/w80/se.png"
+    },
+    "timeFora": {
+      "nome": "Tunisia",
+      "sigla": "TUN",
+      "escudo": "https://flagcdn.com/w80/tn.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 321000000
+    },
+    "golsCasa": 5,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "DVKciNSQZ0KDftpbMLVr": {
+    "fase": "Group H - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782518400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Cape Verde",
+      "sigla": "CPV",
+      "escudo": "https://flagcdn.com/w80/cv.png"
+    },
+    "timeFora": {
+      "nome": "Saudi Arabia",
+      "sigla": "KSA",
+      "escudo": "https://flagcdn.com/w80/sa.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 829000000
+    }
+  },
+  "DguHlOu6qtp3iPChm2l1": {
+    "fase": "Group K - Rodada 13",
+    "dataHora": {
+      "_seconds": 1782266400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Colombia",
+      "sigla": "COL",
+      "escudo": "https://flagcdn.com/w80/co.png"
+    },
+    "timeFora": {
+      "nome": "DR Congo",
+      "sigla": "COD",
+      "escudo": "https://flagcdn.com/w80/cd.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 238000000
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "ENMYCsYJni2MulnxogFO": {
+    "fase": "Group I - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781647200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Iraq",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/iq.png"
+    },
+    "timeFora": {
+      "nome": "Norway",
+      "sigla": "NOR",
+      "escudo": "https://flagcdn.com/w80/no.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 852000000
+    },
+    "golsCasa": 1,
+    "golsFora": 4,
+    "encerrado": true
+  },
+  "EqQjDrDcEEliYPiwk7rl": {
+    "fase": "Group J - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781658000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Argentina",
+      "sigla": "ARG",
+      "escudo": "https://flagcdn.com/w80/ar.png"
+    },
+    "timeFora": {
+      "nome": "Algeria",
+      "sigla": "ALG",
+      "escudo": "https://flagcdn.com/w80/dz.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 923000000
+    }
+  },
+  "FJ5d9ne06enWQbe7q0oF": {
+    "fase": "Group D - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781924400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "timeFora": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 16000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "FerLTz19elSPq9P2Kg3D": {
+    "fase": "Group I - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781636400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "France",
+      "sigla": "FRA",
+      "escudo": "https://flagcdn.com/w80/fr.png"
+    },
+    "timeFora": {
+      "nome": "Senegal",
+      "sigla": "SEN",
+      "escudo": "https://flagcdn.com/w80/sn.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 818000000
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "Fog6mv0QtLrvsrixtCJc": {
+    "fase": "Group C - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782338400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Morocco",
+      "sigla": "MOR",
+      "escudo": "https://flagcdn.com/w80/ma.png"
+    },
+    "timeFora": {
+      "nome": "Haiti",
+      "sigla": "HAI",
+      "escudo": "https://flagcdn.com/w80/ht.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 905000000
+    },
+    "golsCasa": 4,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "GN6Zt7f6mImEyeJUM5rB": {
+    "fase": "Group F - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782428400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Japan",
+      "sigla": "JAP",
+      "escudo": "https://flagcdn.com/w80/jp.png"
+    },
+    "timeFora": {
+      "nome": "Sweden",
+      "sigla": "SWE",
+      "escudo": "https://flagcdn.com/w80/se.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 425000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "GUGncRHrIPKpfpytbx7s": {
+    "fase": "Group K - Rodada 7",
+    "dataHora": {
+      "_seconds": 1781715600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Portugal",
+      "sigla": "POR",
+      "escudo": "https://flagcdn.com/w80/pt.png"
+    },
+    "timeFora": {
+      "nome": "DR Congo",
+      "sigla": "COD",
+      "escudo": "https://flagcdn.com/w80/cd.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 164000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "HCrT4d44An73oKgKWOUv": {
+    "fase": "Group J - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781668800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Austria",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/at.png"
+    },
+    "timeFora": {
+      "nome": "Jordan",
+      "sigla": "JOR",
+      "escudo": "https://flagcdn.com/w80/jo.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 944000000
+    }
+  },
+  "HETwVVFMRMsr8tvenoJ9": {
+    "fase": "Group C - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781906400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Scotland",
+      "sigla": "SCO",
+      "escudo": "https://flagcdn.com/w80/gb-sct.png"
+    },
+    "timeFora": {
+      "nome": "Morocco",
+      "sigla": "MOR",
+      "escudo": "https://flagcdn.com/w80/ma.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 808000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "HdNg42GW525A35MaXGQ9": {
+    "fase": "Group D - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782439200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "timeFora": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 51000000
+    },
+    "golsCasa": 3,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "HhGVPxLnXgw2EnyUX2rG": {
+    "fase": "Group L - Rodada 13",
+    "dataHora": {
+      "_seconds": 1782255600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Panama",
+      "sigla": "PAN",
+      "escudo": "https://flagcdn.com/w80/pa.png"
+    },
+    "timeFora": {
+      "nome": "Croatia",
+      "sigla": "CRO",
+      "escudo": "https://flagcdn.com/w80/hr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 382000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "InkxJwSuQO4AVA4pLumR": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783382400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W81",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W82",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 69000000
+    }
+  },
+  "InqXqdrUzPFvGmQ2j0vR": {
+    "fase": "Group A - Rodada 8",
+    "dataHora": {
+      "_seconds": 1781830800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "timeFora": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 68000000
+    }
+  },
+  "L09YAMa7tOeywvQYifL1": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782781200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Netherlands",
+      "sigla": "NET",
+      "escudo": "https://flagcdn.com/w80/nl.png"
+    },
+    "timeFora": {
+      "nome": "Morocco",
+      "sigla": "MOR",
+      "escudo": "https://flagcdn.com/w80/ma.png"
+    },
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 171000000
+    },
+    "golsCasa": 2,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "LXQkhM4C5sKluIulbvPv": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783198800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W74",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W77",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 909000000
+    }
+  },
+  "Lx0UztPbmi1wgQNtkZZw": {
+    "fase": "Group A - Rodada 8",
+    "dataHora": {
+      "_seconds": 1781830800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "timeFora": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 268000000
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "Mf3lk18QJlh2CtOZiJbq": {
+    "fase": "Group L - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782594000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Panama",
+      "sigla": "PAN",
+      "escudo": "https://flagcdn.com/w80/pa.png"
+    },
+    "timeFora": {
+      "nome": "England",
+      "sigla": "ENG",
+      "escudo": "https://flagcdn.com/w80/gb-eng.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 416000000
+    },
+    "golsCasa": 0,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "NCfgM69LbsTS40VoG08A": {
+    "fase": "Group B - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782327600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Switzerland",
+      "sigla": "SWI",
+      "escudo": "https://flagcdn.com/w80/ch.png"
+    },
+    "timeFora": {
+      "nome": "Canada",
+      "sigla": "CAN",
+      "escudo": "https://flagcdn.com/w80/ca.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 667000000
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "O871jJ9Rv8Td0Ig6H9Jm": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782950400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1D",
+      "sigla": "D",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3B/E/F/I/J",
+      "sigla": "BEF",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 685000000
+    }
+  },
+  "ONxAauoynrUnHqetHH7o": {
+    "fase": "Semi-final",
+    "dataHora": {
+      "_seconds": 1784142000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W99",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W100",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 251000000
+    }
+  },
+  "PfqPxuj3984wkrcywzy1": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783033200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "2K",
+      "sigla": "K",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "2L",
+      "sigla": "L",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 747000000
+    }
+  },
+  "Pq0sKjzHSF3ibERLKOHE": {
+    "fase": "Group H - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782518400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Uruguay",
+      "sigla": "URU",
+      "escudo": "https://flagcdn.com/w80/uy.png"
+    },
+    "timeFora": {
+      "nome": "Spain",
+      "sigla": "SPA",
+      "escudo": "https://flagcdn.com/w80/es.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 859000000
+    }
+  },
+  "QEtQfvE4jnERwlihN5SE": {
+    "fase": "Group H - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782518400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Cape Verde",
+      "sigla": "CPV",
+      "escudo": "https://flagcdn.com/w80/cv.png"
+    },
+    "timeFora": {
+      "nome": "Saudi Arabia",
+      "sigla": "KSA",
+      "escudo": "https://flagcdn.com/w80/sa.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 764000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "QYIHdJRpbQ6FK01jyiuk": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783440000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W86",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W88",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 92000000
+    }
+  },
+  "RowS7xIiLUPTCi1HO5V1": {
+    "fase": "Group B - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781377200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Qatar",
+      "sigla": "QAT",
+      "escudo": "https://flagcdn.com/w80/qa.png"
+    },
+    "timeFora": {
+      "nome": "Switzerland",
+      "sigla": "SWI",
+      "escudo": "https://flagcdn.com/w80/ch.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 511000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "SWd9To8Chctp2HNXLrzm": {
+    "fase": "Group E - Rodada 4",
+    "dataHora": {
+      "_seconds": 1781456400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Germany",
+      "sigla": "GER",
+      "escudo": "https://flagcdn.com/w80/de.png"
+    },
+    "timeFora": {
+      "nome": "Curaçao",
+      "sigla": "CUW",
+      "escudo": "https://flagcdn.com/w80/cw.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 124000000
+    },
+    "golsCasa": 7,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "T8lqoUF83YEPhEGKSRTt": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782765000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Germany",
+      "sigla": "GER",
+      "escudo": "https://flagcdn.com/w80/de.png"
+    },
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 150000000
+    },
+    "timeFora": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 4,
+    "encerrado": true
+  },
+  "TUgjpMRiEEsyxlMrDbfe": {
+    "fase": "Group K - Rodada 7",
+    "dataHora": {
+      "_seconds": 1781748000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Uzbekistan",
+      "sigla": "UZB",
+      "escudo": "https://flagcdn.com/w80/uz.png"
+    },
+    "timeFora": {
+      "nome": "Colombia",
+      "sigla": "COL",
+      "escudo": "https://flagcdn.com/w80/co.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 64000000
+    }
+  },
+  "TiA8TQnEnNjy9xSjoJwD": {
+    "fase": "Group C - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781398800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Haiti",
+      "sigla": "HAI",
+      "escudo": "https://flagcdn.com/w80/ht.png"
+    },
+    "timeFora": {
+      "nome": "Scotland",
+      "sigla": "SCO",
+      "escudo": "https://flagcdn.com/w80/gb-sct.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 770000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "TjcDXE7KLNNrooiFtV2Q": {
+    "fase": "Group A - Rodada 8",
+    "dataHora": {
+      "_seconds": 1781798400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Czech Republic",
+      "sigla": "CZE",
+      "escudo": "https://flagcdn.com/w80/cz.png"
+    },
+    "timeFora": {
+      "nome": "South Africa",
+      "sigla": "RSA",
+      "escudo": "https://flagcdn.com/w80/za.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 202000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "Tl1xDxffy5cWk8H6gEYx": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782950400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "timeFora": {
+      "nome": "3B/E/F/I/J",
+      "sigla": "BEF",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 284000000
+    }
+  },
+  "UEM7QNRPBjsabsVkoPiA": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783018800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1H",
+      "sigla": "H",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "2J",
+      "sigla": "J",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 778000000
+    }
+  },
+  "US3WMKlhXiaO6dmK0PAY": {
+    "fase": "Group G - Rodada 11",
+    "dataHora": {
+      "_seconds": 1782090000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "New Zealand",
+      "sigla": "NZL",
+      "escudo": "https://flagcdn.com/w80/nz.png"
+    },
+    "timeFora": {
+      "nome": "Egypt",
+      "sigla": "EGY",
+      "escudo": "https://flagcdn.com/w80/eg.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 752000000
+    }
+  },
+  "VVZvvGvmAb9QgzkVsRWR": {
+    "fase": "Group J - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781668800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Austria",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/at.png"
+    },
+    "timeFora": {
+      "nome": "Jordan",
+      "sigla": "JOR",
+      "escudo": "https://flagcdn.com/w80/jo.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 14000000
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "WOiFGg1ukCIPxd24ZjT2": {
+    "fase": "Group J - Rodada 6",
+    "dataHora": {
+      "_seconds": 1781658000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Argentina",
+      "sigla": "ARG",
+      "escudo": "https://flagcdn.com/w80/ar.png"
+    },
+    "timeFora": {
+      "nome": "Algeria",
+      "sigla": "ALG",
+      "escudo": "https://flagcdn.com/w80/dz.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 990000000
+    },
+    "golsCasa": 3,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "WV3qnMhqxRUnCaz2VEQ6": {
+    "fase": "Group D - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782439200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "timeFora": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 511000000
+    }
+  },
+  "WkJpaTqLsYvZKZN8Vm24": {
+    "fase": "Group K - Rodada 17",
+    "dataHora": {
+      "_seconds": 1782603000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "DR Congo",
+      "sigla": "COD",
+      "escudo": "https://flagcdn.com/w80/cd.png"
+    },
+    "timeFora": {
+      "nome": "Uzbekistan",
+      "sigla": "UZB",
+      "escudo": "https://flagcdn.com/w80/uz.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 286000000
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "WzEpgzltXkeMUlhgGIRz": {
+    "fase": "Group B - Rodada 8",
+    "dataHora": {
+      "_seconds": 1781809200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Switzerland",
+      "sigla": "SWI",
+      "escudo": "https://flagcdn.com/w80/ch.png"
+    },
+    "timeFora": {
+      "nome": "Bosnia & Herzegovina",
+      "sigla": "BIH",
+      "escudo": "https://flagcdn.com/w80/ba.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 573000000
+    },
+    "golsCasa": 4,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "X0g6i3usBmOYHnvzPFCz": {
+    "fase": "Group K - Rodada 13",
+    "dataHora": {
+      "_seconds": 1782266400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Colombia",
+      "sigla": "COL",
+      "escudo": "https://flagcdn.com/w80/co.png"
+    },
+    "timeFora": {
+      "nome": "DR Congo",
+      "sigla": "COD",
+      "escudo": "https://flagcdn.com/w80/cd.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 84000000
+    }
+  },
+  "XbW088eMxHIoyoN9AZgU": {
+    "fase": "Group A - Rodada 1",
+    "dataHora": {
+      "_seconds": 1781229600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "timeFora": {
+      "nome": "Czech Republic",
+      "sigla": "CZE",
+      "escudo": "https://flagcdn.com/w80/cz.png"
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586312,
+      "_nanoseconds": 996000000
+    }
+  },
+  "XtMpZoOW9nBn6KN0YAoE": {
+    "fase": "Group G - Rodada 5",
+    "dataHora": {
+      "_seconds": 1781571600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Iran",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/ir.png"
+    },
+    "timeFora": {
+      "nome": "New Zealand",
+      "sigla": "NZL",
+      "escudo": "https://flagcdn.com/w80/nz.png"
+    },
+    "golsCasa": 2,
+    "golsFora": 2,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 714000000
+    }
+  },
+  "Y4psY2cv6STXhmumv9nE": {
+    "fase": "Group B - Rodada 2",
+    "dataHora": {
+      "_seconds": 1781290800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Canada",
+      "sigla": "CAN",
+      "escudo": "https://flagcdn.com/w80/ca.png"
+    },
+    "timeFora": {
+      "nome": "Bosnia & Herzegovina",
+      "sigla": "BIH",
+      "escudo": "https://flagcdn.com/w80/ba.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 452000000
+    }
+  },
+  "Y6qzlKOwJG4KPaJjSOdH": {
+    "fase": "Group C - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781398800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Haiti",
+      "sigla": "HAI",
+      "escudo": "https://flagcdn.com/w80/ht.png"
+    },
+    "timeFora": {
+      "nome": "Scotland",
+      "sigla": "SCO",
+      "escudo": "https://flagcdn.com/w80/gb-sct.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 232000000
+    }
+  },
+  "ZrUF2P6jcsIuyywwuYrN": {
+    "fase": "Group F - Rodada 10",
+    "dataHora": {
+      "_seconds": 1782014400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Tunisia",
+      "sigla": "TUN",
+      "escudo": "https://flagcdn.com/w80/tn.png"
+    },
+    "timeFora": {
+      "nome": "Japan",
+      "sigla": "JAP",
+      "escudo": "https://flagcdn.com/w80/jp.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 388000000
+    },
+    "golsCasa": 0,
+    "golsFora": 4,
+    "encerrado": true
+  },
+  "Zwg2yaHerowjyjfRAJ6U": {
+    "fase": "Group E - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782417600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Curaçao",
+      "sigla": "CUW",
+      "escudo": "https://flagcdn.com/w80/cw.png"
+    },
+    "timeFora": {
+      "nome": "Ivory Coast",
+      "sigla": "CIV",
+      "escudo": "https://flagcdn.com/w80/ci.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 235000000
+    },
+    "golsCasa": 0,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "aQ4kxAYxaxdKZ1BoOr85": {
+    "fase": "Quarter-final",
+    "dataHora": {
+      "_seconds": 1783818000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W95",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W96",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 204000000
+    }
+  },
+  "ab1rycflK3YEdEtpQSpp": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783047600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1B",
+      "sigla": "B",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3E/F/G/I/J",
+      "sigla": "EFG",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 800000000
+    }
+  },
+  "adtOBVo0lDC9elZNgDAe": {
+    "fase": "Group L - Rodada 7",
+    "dataHora": {
+      "_seconds": 1781726400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "England",
+      "sigla": "ENG",
+      "escudo": "https://flagcdn.com/w80/gb-eng.png"
+    },
+    "timeFora": {
+      "nome": "Croatia",
+      "sigla": "CRO",
+      "escudo": "https://flagcdn.com/w80/hr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 310000000
+    },
+    "golsCasa": 4,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "bYPr6WSFMgNiLiA8qYQD": {
+    "fase": "Group G - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782529200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "New Zealand",
+      "sigla": "NZL",
+      "escudo": "https://flagcdn.com/w80/nz.png"
+    },
+    "timeFora": {
+      "nome": "Belgium",
+      "sigla": "BEL",
+      "escudo": "https://flagcdn.com/w80/be.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 641000000
+    },
+    "golsCasa": 1,
+    "golsFora": 5,
+    "encerrado": true
+  },
+  "bZp9cChB0tm6XFU1W8Jp": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782673200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "South Africa",
+      "sigla": "RSA",
+      "escudo": "https://flagcdn.com/w80/za.png"
+    },
+    "timeFora": {
+      "nome": "Canada",
+      "sigla": "CAN",
+      "escudo": "https://flagcdn.com/w80/ca.png"
+    },
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 114000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "byHOfAgUnGlW64ZZ0ztL": {
+    "fase": "Group A - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782349200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "South Africa",
+      "sigla": "RSA",
+      "escudo": "https://flagcdn.com/w80/za.png"
+    },
+    "timeFora": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 178000000
+    }
+  },
+  "cQ1sYt7Da4whuSR1mc44": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783184400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W73",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W75",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 933000000
+    }
+  },
+  "cwJmoZHXlqrZiMcMHmRx": {
+    "fase": "Group E - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782417600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ecuador",
+      "sigla": "ECU",
+      "escudo": "https://flagcdn.com/w80/ec.png"
+    },
+    "timeFora": {
+      "nome": "Germany",
+      "sigla": "GER",
+      "escudo": "https://flagcdn.com/w80/de.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 259000000
+    },
+    "golsFora": 1,
+    "golsCasa": 2,
+    "encerrado": true
+  },
+  "dcwE5Bax9RHbOSGMwzDe": {
+    "fase": "Group C - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781915400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Brazil",
+      "sigla": "BRA",
+      "escudo": "https://flagcdn.com/w80/br.png"
+    },
+    "timeFora": {
+      "nome": "Haiti",
+      "sigla": "HAI",
+      "escudo": "https://flagcdn.com/w80/ht.png"
+    },
+    "golsCasa": 3,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 275000000
+    }
+  },
+  "e0rk6yXc4QKEx3Q8RCCw": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782853200,
+      "_nanoseconds": 0
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 568000000
+    },
+    "timeFora": {
+      "nome": "Sweden",
+      "sigla": "SWE",
+      "escudo": "https://flagcdn.com/w80/se.png"
+    },
+    "timeCasa": {
+      "nome": "France",
+      "sigla": "FRA",
+      "escudo": "https://flagcdn.com/w80/fr.png"
+    }
+  },
+  "eWSovtQMeb72d5BSVaOu": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783382400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W81",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W82",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 400000000
+    }
+  },
+  "edEJwHzOdHilgIH6YBA5": {
+    "fase": "Group E - Rodada 10",
+    "dataHora": {
+      "_seconds": 1782000000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ecuador",
+      "sigla": "ECU",
+      "escudo": "https://flagcdn.com/w80/ec.png"
+    },
+    "timeFora": {
+      "nome": "Curaçao",
+      "sigla": "CUW",
+      "escudo": "https://flagcdn.com/w80/cw.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 572000000
+    }
+  },
+  "fCDmEDeB8cy5b38B0now": {
+    "fase": "Group K - Rodada 13",
+    "dataHora": {
+      "_seconds": 1782234000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Portugal",
+      "sigla": "POR",
+      "escudo": "https://flagcdn.com/w80/pt.png"
+    },
+    "timeFora": {
+      "nome": "Uzbekistan",
+      "sigla": "UZB",
+      "escudo": "https://flagcdn.com/w80/uz.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 213000000
+    },
+    "golsCasa": 5,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "fEsCer5fJHsU5TjO0eQ6": {
+    "fase": "Group I - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782172800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Norway",
+      "sigla": "NOR",
+      "escudo": "https://flagcdn.com/w80/no.png"
+    },
+    "timeFora": {
+      "nome": "Senegal",
+      "sigla": "SEN",
+      "escudo": "https://flagcdn.com/w80/sn.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 918000000
+    },
+    "golsCasa": 3,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "fdeiy065SDDy3QPDxY80": {
+    "fase": "Group F - Rodada 10",
+    "dataHora": {
+      "_seconds": 1781974800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Netherlands",
+      "sigla": "NET",
+      "escudo": "https://flagcdn.com/w80/nl.png"
+    },
+    "timeFora": {
+      "nome": "Sweden",
+      "sigla": "SWE",
+      "escudo": "https://flagcdn.com/w80/se.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 356000000
+    },
+    "golsCasa": 5,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "h45QfIDM4GxM9NX74YNB": {
+    "fase": "Group G - Rodada 11",
+    "dataHora": {
+      "_seconds": 1782090000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "New Zealand",
+      "sigla": "NZL",
+      "escudo": "https://flagcdn.com/w80/nz.png"
+    },
+    "timeFora": {
+      "nome": "Egypt",
+      "sigla": "EGY",
+      "escudo": "https://flagcdn.com/w80/eg.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 583000000
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "i86UtK0Jp9i0RIKAzkQr": {
+    "fase": "Group L - Rodada 7",
+    "dataHora": {
+      "_seconds": 1781737200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Ghana",
+      "sigla": "GHA",
+      "escudo": "https://flagcdn.com/w80/gh.png"
+    },
+    "timeFora": {
+      "nome": "Panama",
+      "sigla": "PAN",
+      "escudo": "https://flagcdn.com/w80/pa.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 339000000
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "ijbqIc1Oqn09svBvJQat": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783047600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Switzerland",
+      "sigla": "SWI",
+      "escudo": "https://flagcdn.com/w80/ch.png"
+    },
+    "timeFora": {
+      "nome": "3E/F/G/I/J",
+      "sigla": "EFG",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 306000000
+    }
+  },
+  "jhDUPR0CX0I0AEwqWqqB": {
+    "fase": "Group F - Rodada 4",
+    "dataHora": {
+      "_seconds": 1781467200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Netherlands",
+      "sigla": "NET",
+      "escudo": "https://flagcdn.com/w80/nl.png"
+    },
+    "timeFora": {
+      "nome": "Japan",
+      "sigla": "JAP",
+      "escudo": "https://flagcdn.com/w80/jp.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 287000000
+    },
+    "golsCasa": 2,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "jkNpI86z5LYsAnUJXlJM": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782936000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1G",
+      "sigla": "G",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3A/E/H/I/J",
+      "sigla": "AEH",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 716000000
+    }
+  },
+  "k2utc7wNYvSACXg4ezS5": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783101600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "2D",
+      "sigla": "D",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "2G",
+      "sigla": "G",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 882000000
+    }
+  },
+  "kKaVifYWgAS9VJHGPu8O": {
+    "fase": "Group D - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781895600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "timeFora": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 980000000
+    },
+    "golsCasa": 2,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "mp3X1y5eyLlVO1lkMoAp": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783364400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W83",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W84",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 33000000
+    }
+  },
+  "n8GZo8G5AOqzuYPmbLhz": {
+    "fase": "Group B - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782327600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Bosnia & Herzegovina",
+      "sigla": "BIH",
+      "escudo": "https://flagcdn.com/w80/ba.png"
+    },
+    "timeFora": {
+      "nome": "Qatar",
+      "sigla": "QAT",
+      "escudo": "https://flagcdn.com/w80/qa.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 708000000
+    },
+    "golsCasa": 3,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "ntneD6qFkmyZgqqVbP1L": {
+    "fase": "Group H - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782518400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Uruguay",
+      "sigla": "URU",
+      "escudo": "https://flagcdn.com/w80/uy.png"
+    },
+    "timeFora": {
+      "nome": "Spain",
+      "sigla": "SPA",
+      "escudo": "https://flagcdn.com/w80/es.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 795000000
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "oE1jQq2kqzP3nyf5m0MW": {
+    "fase": "Group G - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782529200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Egypt",
+      "sigla": "EGY",
+      "escudo": "https://flagcdn.com/w80/eg.png"
+    },
+    "timeFora": {
+      "nome": "Iran",
+      "sigla": "IRA",
+      "escudo": "https://flagcdn.com/w80/ir.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 605000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "oaMsYkevQXEacbhHIvkG": {
+    "fase": "Grupo A",
+    "dataHora": {
+      "_seconds": 1781204400,
+      "_nanoseconds": 0
+    },
+    "encerrado": true,
+    "golsCasa": 2,
+    "golsFora": 0,
+    "createdAt": {
+      "_seconds": 1781362468,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "México",
+      "sigla": "MEX",
+      "escudo": "MEX"
+    },
+    "timeFora": {
+      "nome": "África do Sul",
+      "sigla": "AFS",
+      "escudo": "AFS"
+    }
+  },
+  "pfG4xqlXyVLqpulSFdBS": {
+    "fase": "Group J - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782147600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Argentina",
+      "sigla": "ARG",
+      "escudo": "https://flagcdn.com/w80/ar.png"
+    },
+    "timeFora": {
+      "nome": "Austria",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/at.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 37000000
+    },
+    "golsCasa": 2,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "q3a5hKXSSWBDJCFAPYT8": {
+    "fase": "Group H - Rodada 5",
+    "dataHora": {
+      "_seconds": 1781539200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Spain",
+      "sigla": "SPA",
+      "escudo": "https://flagcdn.com/w80/es.png"
+    },
+    "timeFora": {
+      "nome": "Cape Verde",
+      "sigla": "CPV",
+      "escudo": "https://flagcdn.com/w80/cv.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 673000000
+    },
+    "golsCasa": 0,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "q4IYjvNxBPQURzaGAWNS": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783101600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "timeFora": {
+      "nome": "2G",
+      "sigla": "G",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 354000000
+    }
+  },
+  "qFzrmSM2zdmAWln6iIWt": {
+    "fase": "Group J - Rodada 12",
+    "dataHora": {
+      "_seconds": 1782183600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Jordan",
+      "sigla": "JOR",
+      "escudo": "https://flagcdn.com/w80/jo.png"
+    },
+    "timeFora": {
+      "nome": "Algeria",
+      "sigla": "ALG",
+      "escudo": "https://flagcdn.com/w80/dz.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 73000000
+    },
+    "golsCasa": 1,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "qUOtkq5DW0DMwQWXEYp4": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783296000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W79",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W80",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 986000000
+    }
+  },
+  "qqrb0Zcgt2yVSVZ50ZSc": {
+    "fase": "Group K - Rodada 7",
+    "dataHora": {
+      "_seconds": 1781748000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Uzbekistan",
+      "sigla": "UZB",
+      "escudo": "https://flagcdn.com/w80/uz.png"
+    },
+    "timeFora": {
+      "nome": "Colombia",
+      "sigla": "COL",
+      "escudo": "https://flagcdn.com/w80/co.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 187000000
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "rAoQfk1vC0iypxVOwzFB": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783454400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W85",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W87",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 115000000
+    }
+  },
+  "rRzaOLPiLhBcimzngh7V": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783128600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1K",
+      "sigla": "K",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3D/E/I/J/L",
+      "sigla": "DEI",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 859000000
+    }
+  },
+  "sOKv1CPH69MPCXPJ3LwE": {
+    "fase": "Group C - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781388000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Brazil",
+      "sigla": "BRA",
+      "escudo": "https://flagcdn.com/w80/br.png"
+    },
+    "timeFora": {
+      "nome": "Morocco",
+      "sigla": "MOR",
+      "escudo": "https://flagcdn.com/w80/ma.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 745000000
+    },
+    "golsCasa": 1,
+    "golsFora": 1,
+    "encerrado": true
+  },
+  "ssbrV1HWRcsNHyu7LhAj": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782867600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 253000000
+    },
+    "timeFora": {
+      "nome": "Ecuador",
+      "sigla": "ECU",
+      "escudo": "https://flagcdn.com/w80/ec.png"
+    }
+  },
+  "t1qBrEhYYCkB6NiQrVuv": {
+    "fase": "Group A - Rodada 1",
+    "dataHora": {
+      "_seconds": 1781204400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Mexico",
+      "sigla": "MEX",
+      "escudo": "https://flagcdn.com/w80/mx.png"
+    },
+    "timeFora": {
+      "nome": "South Africa",
+      "sigla": "RSA",
+      "escudo": "https://flagcdn.com/w80/za.png"
+    },
+    "golsCasa": 2,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 51000000
+    }
+  },
+  "tTkj4VtFWpYbwZTbB3VS": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782921600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1L",
+      "sigla": "L",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3E/H/I/J/K",
+      "sigla": "EHI",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 654000000
+    }
+  },
+  "twgMaPAvmwkpX7cFCLiO": {
+    "fase": "Quarter-final",
+    "dataHora": {
+      "_seconds": 1783627200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W89",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W90",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 136000000
+    }
+  },
+  "tz1qsSC2RS5EoZGu5aYb": {
+    "fase": "Group B - Rodada 8",
+    "dataHora": {
+      "_seconds": 1781820000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Canada",
+      "sigla": "CAN",
+      "escudo": "https://flagcdn.com/w80/ca.png"
+    },
+    "timeFora": {
+      "nome": "Qatar",
+      "sigla": "QAT",
+      "escudo": "https://flagcdn.com/w80/qa.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 623000000
+    },
+    "golsFora": 0,
+    "golsCasa": 6,
+    "encerrado": true
+  },
+  "udYSXy4qgLeoN7KPPGTc": {
+    "fase": "Group F - Rodada 15",
+    "dataHora": {
+      "_seconds": 1782428400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Tunisia",
+      "sigla": "TUN",
+      "escudo": "https://flagcdn.com/w80/tn.png"
+    },
+    "timeFora": {
+      "nome": "Netherlands",
+      "sigla": "NET",
+      "escudo": "https://flagcdn.com/w80/nl.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 463000000
+    },
+    "golsCasa": 1,
+    "golsFora": 3,
+    "encerrado": true
+  },
+  "ue3xZNZpVANst1DUyKUi": {
+    "fase": "Group C - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781915400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Brazil",
+      "sigla": "BRA",
+      "escudo": "https://flagcdn.com/w80/br.png"
+    },
+    "timeFora": {
+      "nome": "Haiti",
+      "sigla": "HAI",
+      "escudo": "https://flagcdn.com/w80/ht.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 843000000
+    },
+    "golsCasa": 3,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "vcd2SNTscSKUcXDPeANJ": {
+    "fase": "Group I - Rodada 16",
+    "dataHora": {
+      "_seconds": 1782500400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Norway",
+      "sigla": "NOR",
+      "escudo": "https://flagcdn.com/w80/no.png"
+    },
+    "timeFora": {
+      "nome": "France",
+      "sigla": "FRA",
+      "escudo": "https://flagcdn.com/w80/fr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 941000000
+    },
+    "golsCasa": 1,
+    "golsFora": 4,
+    "encerrado": true
+  },
+  "vt4Vtju4LMNYisYYvMIA": {
+    "fase": "Group H - Rodada 11",
+    "dataHora": {
+      "_seconds": 1782079200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Uruguay",
+      "sigla": "URU",
+      "escudo": "https://flagcdn.com/w80/uy.png"
+    },
+    "timeFora": {
+      "nome": "Cape Verde",
+      "sigla": "CPV",
+      "escudo": "https://flagcdn.com/w80/cv.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 742000000
+    },
+    "golsCasa": 2,
+    "golsFora": 2,
+    "encerrado": true
+  },
+  "wUepAKWIYjWYbvIDBfbk": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783128600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1K",
+      "sigla": "K",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "3D/E/I/J/L",
+      "sigla": "DEI",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 328000000
+    }
+  },
+  "wXHDEAjMU31Vz8R46XOW": {
+    "fase": "Group D - Rodada 2",
+    "dataHora": {
+      "_seconds": 1781312400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "USA",
+      "sigla": "USA",
+      "escudo": "https://flagcdn.com/w80/us.png"
+    },
+    "timeFora": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "golsCasa": 4,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 929000000
+    }
+  },
+  "x4OuJs8kak1jH7VlnqYi": {
+    "fase": "Group A - Rodada 14",
+    "dataHora": {
+      "_seconds": 1782349200,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "South Africa",
+      "sigla": "RSA",
+      "escudo": "https://flagcdn.com/w80/za.png"
+    },
+    "timeFora": {
+      "nome": "South Korea",
+      "sigla": "KOR",
+      "escudo": "https://flagcdn.com/w80/kr.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386185,
+      "_nanoseconds": 395000000
+    },
+    "golsCasa": 1,
+    "golsFora": 0,
+    "encerrado": true
+  },
+  "xDUX1UnVNHnCxmJ5zNJV": {
+    "fase": "Disputa 3º Lugar",
+    "dataHora": {
+      "_seconds": 1784408400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "L101",
+      "sigla": "L",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "L102",
+      "sigla": "L",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386188,
+      "_nanoseconds": 275000000
+    }
+  },
+  "xHSg8VJ6j2BenWRKu2hY": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783296000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "W79",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "W80",
+      "sigla": "W",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 374000000
+    }
+  },
+  "y75obsWmWEvjg3YuoJVm": {
+    "fase": "Group F - Rodada 4",
+    "dataHora": {
+      "_seconds": 1781488800,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Sweden",
+      "sigla": "SWE",
+      "escudo": "https://flagcdn.com/w80/se.png"
+    },
+    "timeFora": {
+      "nome": "Tunisia",
+      "sigla": "TUN",
+      "escudo": "https://flagcdn.com/w80/tn.png"
+    },
+    "golsCasa": 5,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 633000000
+    }
+  },
+  "yR9bGV7AJGsVJ3CYFrlE": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1783116000,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "1J",
+      "sigla": "J",
+      "escudo": ""
+    },
+    "timeFora": {
+      "nome": "2H",
+      "sigla": "H",
+      "escudo": ""
+    },
+    "golsCasa": null,
+    "golsFora": null,
+    "encerrado": false,
+    "createdAt": {
+      "_seconds": 1781386187,
+      "_nanoseconds": 832000000
+    }
+  },
+  "yRwpbUeNxWJWEGOBaS3P": {
+    "fase": "Group F - Rodada 10",
+    "dataHora": {
+      "_seconds": 1782014400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Tunisia",
+      "sigla": "TUN",
+      "escudo": "https://flagcdn.com/w80/tn.png"
+    },
+    "timeFora": {
+      "nome": "Japan",
+      "sigla": "JAP",
+      "escudo": "https://flagcdn.com/w80/jp.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 4,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 675000000
+    }
+  },
+  "zFupM7Gtg4P2GUlYZ3qG": {
+    "fase": "Group D - Rodada 3",
+    "dataHora": {
+      "_seconds": 1781409600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Australia",
+      "sigla": "AUS",
+      "escudo": "https://flagcdn.com/w80/au.png"
+    },
+    "timeFora": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "golsCasa": 2,
+    "golsFora": 0,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 368000000
+    }
+  },
+  "zLBSyrUSCqiA6ZtnzXTl": {
+    "fase": "Group H - Rodada 11",
+    "dataHora": {
+      "_seconds": 1782057600,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Spain",
+      "sigla": "SPA",
+      "escudo": "https://flagcdn.com/w80/es.png"
+    },
+    "timeFora": {
+      "nome": "Saudi Arabia",
+      "sigla": "KSA",
+      "escudo": "https://flagcdn.com/w80/sa.png"
+    },
+    "createdAt": {
+      "_seconds": 1781386186,
+      "_nanoseconds": 721000000
+    },
+    "golsFora": 0,
+    "golsCasa": 4,
+    "encerrado": true
+  },
+  "zLXAR8nE8VMkSVIGRzNm": {
+    "fase": "Group D - Rodada 9",
+    "dataHora": {
+      "_seconds": 1781924400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Turkey",
+      "sigla": "TUR",
+      "escudo": "https://flagcdn.com/w80/tr.png"
+    },
+    "timeFora": {
+      "nome": "Paraguay",
+      "sigla": "PAR",
+      "escudo": "https://flagcdn.com/w80/py.png"
+    },
+    "golsCasa": 0,
+    "golsFora": 1,
+    "encerrado": true,
+    "createdAt": {
+      "_seconds": 1782586313,
+      "_nanoseconds": 418000000
+    }
+  },
+  "zS6ZoECLrpQqWsEED0M0": {
+    "fase": "Oitavas de Final",
+    "dataHora": {
+      "_seconds": 1782752400,
+      "_nanoseconds": 0
+    },
+    "timeCasa": {
+      "nome": "Brazil",
+      "sigla": "BRA",
+      "escudo": "https://flagcdn.com/w80/br.png"
+    },
+    "timeFora": {
+      "nome": "Japan",
+      "sigla": "JAP",
+      "escudo": "https://flagcdn.com/w80/jp.png"
+    },
+    "createdAt": {
+      "_seconds": 1782586314,
+      "_nanoseconds": 196000000
+    },
+    "golsCasa": 2,
+    "golsFora": 1,
+    "encerrado": true
+  }
+}

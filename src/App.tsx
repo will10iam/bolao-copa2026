@@ -2,15 +2,13 @@ import { RouterProvider } from 'react-router-dom'
 import { router } from './router'
 import { ToastContainer } from '@/components/ui'
 import { AuthProvider } from '@/features/auth'
-import { PixModal } from '@/components/shared/PixModal'
-import { usePixModal } from '@/hooks/usePixModal'
+import { NewRulesNotice } from '@/components/shared/NewRulesNotice'
 
 function AppInner() {
-  const { showPixModal, closePixModal } = usePixModal()
   return (
     <>
       <RouterProvider router={router} />
-      <PixModal isOpen={showPixModal} onClose={closePixModal} />
+      <NewRulesNotice />
       <ToastContainer />
     </>
   )

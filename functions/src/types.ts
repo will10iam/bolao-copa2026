@@ -14,6 +14,7 @@ export interface Match {
   golsCasa: number | null
   golsFora: number | null
   encerrado: boolean
+  classificado?: 'timeCasa' | 'timeFora' | null
   createdAt: Timestamp
 }
 
@@ -22,6 +23,7 @@ export interface Prediction {
   matchId: string
   golsCasa: number
   golsFora: number
+  classificado?: 'timeCasa' | 'timeFora' | null
   pontos: number
   createdAt: Timestamp
   updatedAt: Timestamp

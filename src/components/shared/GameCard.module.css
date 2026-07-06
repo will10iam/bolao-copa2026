@@ -126,6 +126,88 @@
   color: var(--text-muted);
 }
 
+/* Pênaltis — seleção visual com cards de time */
+.penaltyBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: linear-gradient(135deg, rgba(245,158,11,0.1) 0%, rgba(245,158,11,0.04) 100%);
+  border: 1px solid var(--amber);
+  border-radius: var(--radius-lg);
+}
+
+.penaltyHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.penaltyIcon {
+  font-size: var(--text-lg);
+}
+
+.penaltyHint {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--amber);
+}
+
+.penaltyOptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.penaltyOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background-color: var(--bg-elevated);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  transition: border-color var(--transition), background-color var(--transition), color var(--transition);
+}
+
+.penaltyOption:hover {
+  border-color: var(--amber);
+}
+
+.penaltyOptionActive {
+  border-color: var(--amber);
+  background-color: var(--amber-dim);
+  color: var(--amber);
+}
+
+.penaltyChoice {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* Resultado oficial de pênaltis */
+.penaltyResult {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  background-color: var(--bg-elevated);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.penaltyResult strong {
+  color: var(--accent);
+}
+
 /* Palpite + pontos */
 .predictionResult {
   display: flex;
@@ -155,20 +237,9 @@
   flex-shrink: 0;
 }
 
-.pointsExact {
-  background-color: var(--accent-dim);
-  color: var(--accent);
-}
-
-.pointsWinner {
-  background-color: var(--blue-dim);
-  color: var(--blue);
-}
-
-.pointsWrong {
-  background-color: var(--red-dim);
-  color: var(--red);
-}
+.pointsExact  { background-color: var(--accent-dim); color: var(--accent); }
+.pointsWinner { background-color: var(--blue-dim);   color: var(--blue);   }
+.pointsWrong  { background-color: var(--red-dim);    color: var(--red);    }
 
 .provisional {
   font-size: var(--text-xs);
@@ -181,7 +252,6 @@
   text-align: center;
 }
 
-/* Botão ver todos */
 .allPredictionsBtn {
   font-size: var(--text-sm);
   font-weight: 600;
@@ -195,4 +265,11 @@
 
 .allPredictionsBtn:hover {
   background-color: var(--accent-dim);
+}
+
+.hiddenNotice {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-align: center;
+  font-style: italic;
 }

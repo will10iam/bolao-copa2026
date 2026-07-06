@@ -1,153 +1,135 @@
-/**
- * Script de recálculo completo de pontos
- * =======================================
- * Zera todos os pontos e recalcula do zero baseado nos palpites
- * registrados vs resultados reais dos jogos encerrados.
- *
- * Útil quando:
- * - Houve inconsistência no banco
- * - Jogos foram reabertos/corrigidos manualmente
- * - Cloud Function falhou em algum momento
- *
- * Como usar:
- *   npm run recalcular:pontos
- */
-
 import { initializeApp, cert, type ServiceAccount } from 'firebase-admin/app'
-import { getFirestore, FieldValue } from 'firebase-admin/firestore'
+import { getFirestore } from 'firebase-admin/firestore'
 import * as fs from 'fs'
 import * as path from 'path'
 
-const SERVICE_ACCOUNT_PATH = path.join(process.cwd(), 'scripts', 'serviceAccount.json')
-if (!fs.existsSync(SERVICE_ACCOUNT_PATH)) {
-  console.error('❌ scripts/serviceAccount.json não encontrado.')
-  process.exit(1)
-}
-
-const serviceAccount = JSON.parse(fs.readFileSync(SERVICE_ACCOUNT_PATH, 'utf-8')) as ServiceAccount
-initializeApp({ credential: cert(serviceAccount) })
+const SA = path.join(process.cwd(), 'scripts', 'serviceAccount.json')
+if (!fs.existsSync(SA)) { console.error('❌ serviceAccount.json não encontrado.'); process.exit(1) }
+initializeApp({ credential: cert(JSON.parse(fs.readFileSync(SA, 'utf-8')) as ServiceAccount) })
 const db = getFirestore()
 
-// ── Regras de pontuação (espelho do scoring.ts das functions) ──────────────
-
-const POINTS_EXACT  = 10
+const POINTS_EXACT = 10
 const POINTS_WINNER = 5
+const POINTS_PENALTIES = 10
 
-function outcome(g1: number, g2: number) {
-  return g1 > g2 ? 'casa' : g1 < g2 ? 'fora' : 'empate'
+type Outcome = 'casa' | 'fora' | 'empate'
+function outcome(g1: number, g2: number): Outcome {
+  if (g1 > g2) return 'casa'
+  if (g1 < g2) return 'fora'
+  return 'empate'
 }
 
-function calcPoints(pred: { golsCasa: number; golsFora: number }, result: { golsCasa: number; golsFora: number }): number {
+interface PredIn { golsCasa: number; golsFora: number; classificado?: string | null }
+interface ResIn  { golsCasa: number; golsFora: number; classificado?: string | null }
+
+function calcPoints(pred: PredIn, result: ResIn): number {
+  const predO = outcome(pred.golsCasa, pred.golsFora)
+  const resO  = outcome(result.golsCasa, result.golsFora)
+
   if (pred.golsCasa === result.golsCasa && pred.golsFora === result.golsFora) return POINTS_EXACT
-  if (outcome(pred.golsCasa, pred.golsFora) === outcome(result.golsCasa, result.golsFora)) return POINTS_WINNER
+
+  if (resO === 'empate') {
+    if (predO === 'empate') {
+      if (pred.classificado && result.classificado && pred.classificado === result.classificado) return POINTS_PENALTIES
+      return 0
+    }
+    return 0
+  }
+
+  if (predO === resO) return POINTS_WINNER
   return 0
 }
 
-// ── Main ──────────────────────────────────────────────────────────────────
-
 async function main() {
-  console.log('\n🔄 RECÁLCULO COMPLETO DE PONTOS\n')
+  console.log('\n🔄 RECÁLCULO COMPLETO DE PONTOS (com regras de pênaltis)\n')
 
-  // 1. Busca todos os jogos encerrados com placar válido
   const matchesSnap = await db.collection('matches').where('encerrado', '==', true).get()
-  const encerrados = matchesSnap.docs.filter(
-    (d) => d.data().golsCasa != null && d.data().golsFora != null
-  )
-  console.log(`📋 ${encerrados.length} jogos encerrados encontrados.`)
+  const results: Record<string, ResIn> = {}
+  matchesSnap.docs
+    .filter(d => d.data().golsCasa != null && d.data().golsFora != null)
+    .forEach(d => {
+      results[d.id] = {
+        golsCasa: Number(d.data().golsCasa),
+        golsFora: Number(d.data().golsFora),
+        classificado: d.data().classificado ?? null,
+      }
+    })
+  console.log(`📋 ${Object.keys(results).length} jogos encerrados com placar válido.`)
 
-  // 2. Busca todos os palpites
   const predsSnap = await db.collection('predictions').get()
   console.log(`🎯 ${predsSnap.size} palpites encontrados.`)
 
-  // 3. Busca todos os usuários
   const usersSnap = await db.collection('users').get()
   console.log(`👤 ${usersSnap.size} usuários encontrados.\n`)
 
-  // 4. Mapa matchId → resultado
-  const results: Record<string, { golsCasa: number; golsFora: number }> = {}
-  encerrados.forEach((d) => {
-    const data = d.data()
-    results[d.id] = { golsCasa: Number(data.golsCasa), golsFora: Number(data.golsFora) }
-  })
-
-  // 5. Zera contadores de todos os usuários
   const BATCH_SIZE = 400
-  const userDocs = usersSnap.docs
-  for (let i = 0; i < userDocs.length; i += BATCH_SIZE) {
+
+  // Zera contadores
+  for (let i = 0; i < usersSnap.docs.length; i += BATCH_SIZE) {
     const batch = db.batch()
-    userDocs.slice(i, i + BATCH_SIZE).forEach((d) => {
-      batch.update(d.ref, { pontuacaoTotal: 0, exactScores: 0, correctWinners: 0 })
+    usersSnap.docs.slice(i, i + BATCH_SIZE).forEach(d => {
+      batch.update(d.ref, { pontuacaoTotal: 0, exactScores: 0, correctWinners: 0, drawAdvances: 0 })
     })
     await batch.commit()
   }
   console.log('✅ Pontuações zeradas.\n')
 
-  // 6. Recalcula cada palpite
-  // Acumula incrementos por usuário para aplicar em batch
-  const userIncrements: Record<string, { pontuacaoTotal: number; exactScores: number; correctWinners: number }> = {}
+  const userIncrements: Record<string, { pontuacaoTotal: number; exactScores: number; correctWinners: number; drawAdvances: number }> = {}
 
-  const predBatches: FirebaseFirestore.WriteBatch[] = []
   let currentBatch = db.batch()
   let batchCount = 0
+  let processed = 0
 
   for (const predDoc of predsSnap.docs) {
     const pred = predDoc.data()
     const result = results[pred.matchId]
-
-    let newPontos = 0
-    if (result) {
-      newPontos = calcPoints(
-        { golsCasa: Number(pred.golsCasa), golsFora: Number(pred.golsFora) },
-        result
-      )
-    }
+    const newPontos = result
+      ? calcPoints(
+          { golsCasa: Number(pred.golsCasa), golsFora: Number(pred.golsFora), classificado: pred.classificado ?? null },
+          result
+        )
+      : 0
 
     currentBatch.update(predDoc.ref, { pontos: newPontos })
     batchCount++
+    processed++
 
     if (!userIncrements[pred.userId]) {
-      userIncrements[pred.userId] = { pontuacaoTotal: 0, exactScores: 0, correctWinners: 0 }
+      userIncrements[pred.userId] = { pontuacaoTotal: 0, exactScores: 0, correctWinners: 0, drawAdvances: 0 }
     }
     userIncrements[pred.userId].pontuacaoTotal += newPontos
-    if (newPontos === POINTS_EXACT)  userIncrements[pred.userId].exactScores++
-    if (newPontos === POINTS_WINNER) userIncrements[pred.userId].correctWinners++
+    if (newPontos === POINTS_EXACT && !pred.classificado)      userIncrements[pred.userId].exactScores++
+    if (newPontos === POINTS_WINNER)                            userIncrements[pred.userId].correctWinners++
+    if (newPontos === POINTS_PENALTIES && pred.classificado)    userIncrements[pred.userId].drawAdvances++
 
     if (batchCount >= BATCH_SIZE) {
-      predBatches.push(currentBatch)
+      await currentBatch.commit()
       currentBatch = db.batch()
       batchCount = 0
     }
   }
-  if (batchCount > 0) predBatches.push(currentBatch)
+  if (batchCount > 0) await currentBatch.commit()
+  console.log(`✅ ${processed} palpites recalculados.`)
 
-  for (const batch of predBatches) await batch.commit()
-  console.log(`✅ ${predsSnap.size} palpites recalculados.`)
-
-  // 7. Aplica incrementos nos usuários
   const userEntries = Object.entries(userIncrements)
   for (let i = 0; i < userEntries.length; i += BATCH_SIZE) {
     const batch = db.batch()
     userEntries.slice(i, i + BATCH_SIZE).forEach(([uid, inc]) => {
-      batch.update(db.collection('users').doc(uid), {
-        pontuacaoTotal:  inc.pontuacaoTotal,
-        exactScores:     inc.exactScores,
-        correctWinners:  inc.correctWinners,
-      })
+      batch.update(db.collection('users').doc(uid), inc)
     })
     await batch.commit()
   }
   console.log(`✅ Pontuações de ${userEntries.length} usuário(s) atualizadas.`)
 
-  // 8. Resumo
-  console.log('\n📊 Resumo por usuário:')
-  const updatedUsers = await db.collection('users').orderBy('pontuacaoTotal', 'desc').get()
-  updatedUsers.docs.forEach((d, i) => {
+  console.log('\n📊 Resumo:')
+  const updated = await db.collection('users').orderBy('pontuacaoTotal', 'desc').get()
+  updated.docs.forEach((d, i) => {
     const u = d.data()
-    console.log(`  ${i + 1}. ${u.nome} — ${u.pontuacaoTotal} pts (${u.exactScores ?? 0} exatos)`)
+    console.log(`  ${i+1}. ${u.nome} — ${u.pontuacaoTotal} pts (${u.exactScores ?? 0} exatos, ${u.drawAdvances ?? 0} pênaltis)`)
   })
 
-  console.log('\n🏁 Recálculo concluído!\n')
+  console.log('\n🏁 Concluído!\n')
   process.exit(0)
 }
 
-main().catch((err) => { console.error('❌', err); process.exit(1) })
+main().catch(e => { console.error('❌', e); process.exit(1) })

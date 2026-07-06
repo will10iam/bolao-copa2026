@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Card, Button } from '@/components/ui'
+import { Card, Button, /* Select */} from '@/components/ui'
 import { TeamBadge } from './TeamBadge'
 import { ScoreInput } from './ScoreInput'
 import { StatusBadge, type StatusBadgeVariant } from './StatusBadge'
@@ -9,7 +9,7 @@ import { calculateMatchPoints } from '@/utils/scoring'
 import { savePrediction } from '@/lib/predictionsService'
 import { isBolaoOpen } from '@/config/bolao'
 import { toast } from '@/store/toastStore'
-import type { Match, Prediction } from '@/types'
+import type { Match, Prediction, Classificado } from '@/types'
 import styles from './GameCard.module.css'
 
 interface GameCardProps {
@@ -23,23 +23,20 @@ function clsx(...classes: (string | boolean | undefined)[]) {
 }
 
 export function GameCard({ match, prediction, userId }: GameCardProps) {
-  const bolaoOpen = isBolaoOpen()
+  const bolaoOpen  = isBolaoOpen()
+  const timeLocked = match.encerrado || isPast(match.dataHora)
 
-  /**
-   * Palpite bloqueado para edição se:
-   * - Jogo encerrado, OU
-   * - Horário passou, OU
-   * - Bolão não aberto, OU
-   * - Usuário JÁ salvou o palpite (após salvar, não pode mais editar)
-   */
-  const alreadySaved = !!prediction
-  const timeLocked   = match.encerrado || isPast(match.dataHora)
-  const locked       = !bolaoOpen || timeLocked || alreadySaved
+  // Palpite editável livremente até o jogo começar
+  const locked = !bolaoOpen || timeLocked
+
+  // Palpites de outros usuários só ficam visíveis após o início da partida
+  const predictionsVisible = timeLocked
 
   const hasLiveScore = match.golsCasa != null && match.golsFora != null
 
   const [golsCasa, setGolsCasa] = useState<number>(prediction?.golsCasa ?? 0)
   const [golsFora, setGolsFora] = useState<number>(prediction?.golsFora ?? 0)
+  const [classificado, setClassificado] = useState<Classificado | ''>(prediction?.classificado ?? '')
   const [isSaving, setIsSaving] = useState(false)
   const [showAllPredictions, setShowAllPredictions] = useState(false)
 
@@ -47,15 +44,23 @@ export function GameCard({ match, prediction, userId }: GameCardProps) {
     if (prediction) {
       setGolsCasa(prediction.golsCasa)
       setGolsFora(prediction.golsFora)
+      setClassificado(prediction.classificado ?? '')
     }
   }, [prediction])
 
-  // Pontos provisórios durante o jogo
+  const isPredictingDraw = golsCasa === golsFora
+  const hasSaved = !!prediction
+  const hasChanges =
+    !hasSaved ||
+    golsCasa !== prediction?.golsCasa ||
+    golsFora !== prediction?.golsFora ||
+    classificado !== (prediction?.classificado ?? '')
+
   const livePoints =
     prediction && hasLiveScore
       ? calculateMatchPoints(
-          { golsCasa: prediction.golsCasa, golsFora: prediction.golsFora },
-          { golsCasa: match.golsCasa!, golsFora: match.golsFora! }
+          { golsCasa: prediction.golsCasa, golsFora: prediction.golsFora, classificado: prediction.classificado },
+          { golsCasa: match.golsCasa!, golsFora: match.golsFora!, classificado: match.classificado }
         )
       : null
 
@@ -65,20 +70,34 @@ export function GameCard({ match, prediction, userId }: GameCardProps) {
   const isLive = isPast(match.dataHora) && !match.encerrado
 
   let statusVariant: StatusBadgeVariant = 'open'
-  if (timeLocked)   statusVariant = 'closed'
-  else if (alreadySaved) statusVariant = 'saved'
+  if (timeLocked) statusVariant = 'closed'
+  else if (hasSaved && !hasChanges) statusVariant = 'saved'
+
+  const canSave = !locked && hasChanges && (!isPredictingDraw || !!classificado)
 
   async function handleSave() {
+    if (isPredictingDraw && !classificado) {
+      toast.error('Selecione quem vence nos pênaltis')
+      return
+    }
     setIsSaving(true)
     try {
-      await savePrediction({ userId, matchId: match.id, golsCasa, golsFora })
-      toast.success('Palpite salvo — não é possível alterar depois!')
+      await savePrediction({
+        userId,
+        matchId: match.id,
+        golsCasa,
+        golsFora,
+        classificado: isPredictingDraw ? (classificado || null) : null,
+      })
+      toast.success('Palpite salvo')
     } catch {
       toast.error('Não foi possível salvar o palpite')
     } finally {
       setIsSaving(false)
     }
   }
+
+  const resultIsDraw = hasLiveScore && match.golsCasa === match.golsFora
 
   return (
     <>
@@ -97,7 +116,7 @@ export function GameCard({ match, prediction, userId }: GameCardProps) {
 
         <div className={styles.teams}>
           <div className={styles.team}>
-            <TeamBadge escudo={match.timeCasa.escudo}/>
+            <TeamBadge escudo={match.timeCasa.escudo} />
             <span className={styles.teamName}>{match.timeCasa.sigla}</span>
           </div>
 
@@ -140,11 +159,46 @@ export function GameCard({ match, prediction, userId }: GameCardProps) {
           <span>{match.timeFora.nome}</span>
         </div>
 
-        {/* Resultado + pontos quando jogo iniciou */}
+        {/* Select de pênaltis — visual melhorado */}
+        {!hasLiveScore && !locked && isPredictingDraw && (
+          <div className={styles.penaltyBox}>
+            <div className={styles.penaltyHeader}>
+              <span className={styles.penaltyIcon} aria-hidden="true">🥅</span>
+              <p className={styles.penaltyHint}>
+                Empate vai para os pênaltis — quem vence?
+              </p>
+            </div>
+            <div className={styles.penaltyOptions}>
+              <button
+                type="button"
+                className={clsx(styles.penaltyOption, classificado === 'timeCasa' && styles.penaltyOptionActive)}
+                onClick={() => setClassificado('timeCasa')}
+              >
+                <TeamBadge escudo={match.timeCasa.escudo} />
+                <span>{match.timeCasa.sigla}</span>
+              </button>
+              <button
+                type="button"
+                className={clsx(styles.penaltyOption, classificado === 'timeFora' && styles.penaltyOptionActive)}
+                onClick={() => setClassificado('timeFora')}
+              >
+                <TeamBadge escudo={match.timeFora.escudo} />
+                <span>{match.timeFora.sigla}</span>
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* Palpite salvo + pontos */}
         {hasLiveScore && prediction && (
           <div className={styles.predictionResult}>
             <span className={styles.predictionLabel}>
               Seu palpite: <strong>{prediction.golsCasa} x {prediction.golsFora}</strong>
+              {prediction.classificado && (
+                <span className={styles.penaltyChoice}>
+                  {' '}(pênaltis: {prediction.classificado === 'timeCasa' ? match.timeCasa.sigla : match.timeFora.sigla})
+                </span>
+              )}
             </span>
             {pointsToShow !== null && (
               <span className={clsx(
@@ -160,38 +214,35 @@ export function GameCard({ match, prediction, userId }: GameCardProps) {
           </div>
         )}
 
+        {/* Resultado oficial dos pênaltis — aparece quando o jogo encerra empatado */}
+        {match.encerrado && resultIsDraw && match.classificado && (
+          <div className={styles.penaltyResult}>
+            <span aria-hidden="true">🥅</span>
+            <span>
+              Venceu nos pênaltis: <strong>{match.classificado === 'timeCasa' ? match.timeCasa.nome : match.timeFora.nome}</strong>
+            </span>
+          </div>
+        )}
+
         {hasLiveScore && !prediction && (
           <p className={styles.noPrediction}>Você não fez palpite para este jogo.</p>
         )}
 
-        {/* Botão salvar — só aparece se não salvou ainda e jogo não iniciou */}
-        {!timeLocked && !alreadySaved && bolaoOpen && (
-          <Button fullWidth onClick={handleSave} isLoading={isSaving}>
-            Salvar Palpite
+        {/* Botão salvar — sempre visível e habilitado até o jogo começar */}
+        {!timeLocked && bolaoOpen && (
+          <Button fullWidth onClick={handleSave} isLoading={isSaving} disabled={!canSave}>
+            {hasSaved ? 'Atualizar Palpite' : 'Salvar Palpite'}
           </Button>
         )}
 
-        {/* Aviso palpite salvo e bloqueado */}
-        {alreadySaved && !timeLocked && (
-          <p className={styles.savedNotice}>
-            🔒 Palpite salvo. Não é possível alterar.
-          </p>
-        )}
-
-        {/* Ver palpites de todos — só após salvar o próprio palpite ou jogo encerrado */}
-        {(alreadySaved || match.encerrado) && (
-          <button
-            className={styles.allPredictionsBtn}
-            onClick={() => setShowAllPredictions(true)}
-          >
+        {/* Ver palpites de todos — só após início da partida */}
+        {predictionsVisible ? (
+          <button className={styles.allPredictionsBtn} onClick={() => setShowAllPredictions(true)}>
             Ver Palpites de Todos
           </button>
-        )}
-
-        {/* Se não salvou e jogo não iniciou — aviso */}
-        {!alreadySaved && !timeLocked && bolaoOpen && (
+        ) : (
           <p className={styles.hiddenNotice}>
-            👁 Os palpites dos outros participantes ficam visíveis após você salvar o seu.
+            👁 Os palpites de todos ficam visíveis quando a partida começar.
           </p>
         )}
       </Card>
