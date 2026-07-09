@@ -57,7 +57,7 @@ export function DashboardPage() {
             <p>
               Acerte o campeão, vice e artilheiro e ganhe até{' '}
               <strong>70 pontos extras</strong> — pode valer o prêmio em Pix!
-              Você pode alterar quantas vezes quiser até <strong>18/07</strong>.
+              Você pode alterar quantas vezes quiser até <strong>07/07</strong>.
             </p>
           </div>
           <span className={styles.tournamentNoticeArrow} aria-hidden="true">›</span>
