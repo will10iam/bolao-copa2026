@@ -1,0 +1,182 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Confetes animados */
+.confetti {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: calc(-1 * var(--space-4));
+  pointer-events: none;
+}
+
+.confettiItem {
+  font-size: var(--text-xl);
+  animation: floatDown 2s ease-in-out infinite alternate;
+  display: inline-block;
+}
+
+@keyframes floatDown {
+  0%   { transform: translateY(-4px) rotate(-10deg); opacity: 0.7; }
+  100% { transform: translateY(4px)  rotate(10deg);  opacity: 1;   }
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.subtitle {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.avatar {
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 0 6px var(--accent-dim);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+}
+
+.congrats {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: var(--space-4);
+  background-color: var(--bg-elevated);
+  border-radius: var(--radius-lg);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.statValue {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.statDivider {
+  width: 1px;
+  height: 32px;
+  background-color: var(--border);
+}
+
+/* Prêmio */
+.prize {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  background: linear-gradient(135deg, rgba(132,204,22,0.15) 0%, rgba(132,204,22,0.05) 100%);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.prizeIcon {
+  font-size: var(--text-3xl);
+}
+
+.prizeInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.prizeLabel {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.prizeValue {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Lista de parabéns */
+.congratsList {
+  background-color: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.congratsTitle {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.congratsNames {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: center;
+}
+
+.congratsName {
+  font-size: var(--text-xs);
+  background-color: var(--accent-dim);
+  color: var(--accent);
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+}
+
+.congratsMore {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  padding: 2px var(--space-2);
+}
+
+/* Fechar */
+.closeBtn {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  text-decoration: underline;
+  padding: var(--space-2);
+  transition: color var(--transition);
+}
+
+.closeBtn:hover {
+  color: var(--text-primary);
+}
